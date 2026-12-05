@@ -1,6 +1,642 @@
 [
   {
     "guide": {
+      "author": "GOSU..",
+      "id": 409132,
+      "modified": "2026-12-05T14:00:45+00:00",
+      "votes": 1
+    },
+    "lang": "ko",
+    "name": "sihil(시힐)",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409132"
+  },
+  {
+    "guide": {
+      "author": "kchv1ey",
+      "id": 409138,
+      "modified": "2026-12-05T13:52:49+00:00",
+      "votes": 0
+    },
+    "lang": "pl",
+    "name": "firesworn",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409138"
+  },
+  {
+    "guide": {
+      "author": "kchv1ey",
+      "id": 409137,
+      "modified": "2026-12-05T13:42:07+00:00",
+      "votes": 0
+    },
+    "lang": "pl",
+    "name": "UNDEAD COMMANDOS",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409137"
+  },
+  {
+    "guide": {
+      "author": "curinga75",
+      "id": 409129,
+      "modified": "2026-12-05T04:00:47+00:00",
+      "votes": 1
+    },
+    "lang": "pt-BR",
+    "name": "nekker elfos",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409129"
+  },
+  {
+    "guide": {
+      "author": "curinga75",
+      "id": 409127,
+      "modified": "2026-12-05T02:58:44+00:00",
+      "votes": 1
+    },
+    "lang": "pt-BR",
+    "name": "Enxame de Aracnas",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409127"
+  },
+  {
+    "guide": {
+      "author": "curinga75",
+      "id": 409126,
+      "modified": "2026-12-05T02:29:20+00:00",
+      "votes": 1
+    },
+    "lang": "pt-BR",
+    "name": "schirrú",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409126"
+  },
+  {
+    "guide": {
+      "author": "raghav47i",
+      "id": 409125,
+      "modified": "2026-12-04T22:34:24+00:00",
+      "votes": 1
+    },
+    "lang": "en",
+    "name": "Sihil Bomb",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409125"
+  },
+  {
+    "guide": {
+      "author": "dtian1",
+      "id": 409121,
+      "modified": "2026-12-04T17:52:13+00:00",
+      "votes": 0
+    },
+    "lang": "en",
+    "name": "Mahakam Forge_DT",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409121"
+  },
+  {
+    "guide": {
+      "author": "curinga75",
+      "id": 409119,
+      "modified": "2026-12-04T16:37:33+00:00",
+      "votes": 1
+    },
+    "lang": "pt-BR",
+    "name": "nekker",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409119"
+  },
+  {
+    "guide": {
+      "author": "curinga75",
+      "id": 409118,
+      "modified": "2026-12-04T16:33:27+00:00",
+      "votes": 1
+    },
+    "lang": "pt-BR",
+    "name": "nekker",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409118"
+  },
+  {
+    "guide": {
+      "author": "MetallicDanny",
+      "id": 409117,
+      "modified": "2026-12-04T16:01:09+00:00",
+      "votes": 4
+    },
+    "lang": "ru",
+    "name": "☀️Henry assimilate | Генри Ассимка",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409117"
+  },
+  {
+    "guide": {
+      "author": "Er4din",
+      "id": 409115,
+      "modified": "2026-12-04T15:16:55+00:00",
+      "votes": 0
+    },
+    "lang": "en",
+    "name": "Er4din's Upgraded MO Starter Deck",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409115"
+  },
+  {
+    "guide": {
+      "author": "Er4din",
+      "id": 409109,
+      "modified": "2026-12-04T12:43:06+00:00",
+      "votes": 0
+    },
+    "lang": "en",
+    "name": "Er4din's Upgraded NG Starter Deck",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409109"
+  },
+  {
+    "guide": {
+      "author": "Qcento",
+      "id": 409108,
+      "modified": "2026-12-04T03:06:14+00:00",
+      "votes": 1
+    },
+    "lang": "en",
+    "name": "NR'S MOST SLEPT-ON SYNERGY",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409108"
+  },
+  {
+    "guide": {
+      "author": "curinga75",
+      "id": 409107,
+      "modified": "2026-12-04T02:49:13+00:00",
+      "votes": 1
+    },
+    "lang": "pt-BR",
+    "name": "sihil",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409107"
+  },
+  {
+    "guide": {
+      "author": "Er4din",
+      "id": 409106,
+      "modified": "2026-12-04T02:28:58+00:00",
+      "votes": 0
+    },
+    "lang": "en",
+    "name": "Er4din's Beginner ST Starter Deck",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409106"
+  },
+  {
+    "guide": {
+      "author": "curinga75",
+      "id": 409105,
+      "modified": "2026-12-04T00:58:37+00:00",
+      "votes": 1
+    },
+    "lang": "pt-BR",
+    "name": "sigvald",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409105"
+  },
+  {
+    "guide": {
+      "author": "pRadoSaf",
+      "id": 409104,
+      "modified": "2026-12-03T21:36:36+00:00",
+      "votes": 1
+    },
+    "lang": "ru",
+    "name": "Full Gold",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409104"
+  },
+  {
+    "guide": {
+      "author": "stellinka",
+      "id": 409097,
+      "modified": "2026-12-03T15:43:57+00:00",
+      "votes": 2
+    },
+    "lang": "en",
+    "name": "122026",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409097"
+  },
+  {
+    "guide": {
+      "author": "GpelllHuK",
+      "id": 409094,
+      "modified": "2026-12-03T13:41:26+00:00",
+      "votes": 1
+    },
+    "lang": "ru",
+    "name": "Лирийские скорострелы 2.0",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409094"
+  },
+  {
+    "guide": {
+      "author": "GOSU..",
+      "id": 408990,
+      "modified": "2026-12-03T12:35:30+00:00",
+      "votes": 6
+    },
+    "lang": "ko",
+    "name": "ADA (아다)",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/408990"
+  },
+  {
+    "guide": {
+      "author": "GOSU..",
+      "id": 409091,
+      "modified": "2026-12-03T02:09:24+00:00",
+      "votes": 3
+    },
+    "lang": "ko",
+    "name": "Siege(공성병기)",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409091"
+  },
+  {
+    "guide": {
+      "author": "MAROVVVAK",
+      "id": 409067,
+      "modified": "2026-12-02T21:47:07+00:00",
+      "votes": 1
+    },
+    "lang": "ru",
+    "name": "⚓Компассные Пираты 4 Фрейи",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409067"
+  },
+  {
+    "guide": {
+      "author": "KingOfBreadsticks",
+      "id": 409076,
+      "modified": "2026-12-02T20:49:58+00:00",
+      "votes": 3
+    },
+    "lang": "en",
+    "name": "Skellige Beasts",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409076"
+  },
+  {
+    "guide": {
+      "author": "stellinka",
+      "id": 409086,
+      "modified": "2026-12-02T19:03:58+00:00",
+      "votes": 4
+    },
+    "lang": "en",
+    "name": "122026",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409086"
+  },
+  {
+    "guide": {
+      "author": "2gAmeArt",
+      "id": 409084,
+      "modified": "2026-12-02T17:56:20+00:00",
+      "votes": 0
+    },
+    "lang": "ru",
+    "name": "Плоды Ийсгита",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409084"
+  },
+  {
+    "guide": {
+      "author": "3w0",
+      "id": 409083,
+      "modified": "2026-12-02T17:52:25+00:00",
+      "votes": 0
+    },
+    "lang": "en",
+    "name": "SBS BARNES WALLACE BEAR BOMB",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409083"
+  },
+  {
+    "guide": {
+      "author": "MetallicDanny",
+      "id": 409079,
+      "modified": "2026-12-02T15:23:21+00:00",
+      "votes": 5
+    },
+    "lang": "ru",
+    "name": "🪔Аладдины | Mages🧞‍♂️",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409079"
+  },
+  {
+    "guide": {
+      "author": "dazzlar97",
+      "id": 409073,
+      "modified": "2026-12-02T12:36:38+00:00",
+      "votes": 1
+    },
+    "lang": "en",
+    "name": "Reavers Meme",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409073"
+  },
+  {
+    "guide": {
+      "author": "FlorianKoch",
+      "id": 409072,
+      "modified": "2026-12-02T12:01:53+00:00",
+      "votes": 0
+    },
+    "lang": "de",
+    "name": "Nauzica Doppelte Hand",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409072"
+  },
+  {
+    "guide": {
+      "author": "dazzlar97",
+      "id": 409071,
+      "modified": "2026-12-02T11:59:06+00:00",
+      "votes": 0
+    },
+    "lang": "en",
+    "name": "Madoc Meme Bombs",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409071"
+  },
+  {
+    "guide": {
+      "author": "alkso",
+      "id": 409068,
+      "modified": "2026-12-02T09:56:05+00:00",
+      "votes": 1
+    },
+    "lang": "ru",
+    "name": "ВАМПИРЫ МАЭСТРО",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409068"
+  },
+  {
+    "guide": {
+      "author": "Deyfre",
+      "id": 409008,
+      "modified": "2026-12-02T08:44:52+00:00",
+      "votes": 0
+    },
+    "lang": "en",
+    "name": "Northern Witchers",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409008"
+  },
+  {
+    "guide": {
+      "author": "firepanda.",
+      "id": 409066,
+      "modified": "2026-12-02T06:29:51+00:00",
+      "votes": 0
+    },
+    "lang": "ru",
+    "name": "Накер осада",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409066"
+  },
+  {
+    "guide": {
+      "author": "Cecak",
+      "id": 409065,
+      "modified": "2026-12-02T05:03:36+00:00",
+      "votes": 0
+    },
+    "lang": "en",
+    "name": "cecak dwarves",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409065"
+  },
+  {
+    "guide": {
+      "author": "90andramed",
+      "id": 409063,
+      "modified": "2026-12-02T01:25:40+00:00",
+      "votes": 1
+    },
+    "lang": "ru",
+    "name": "Путешествие Лавка",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409063"
+  },
+  {
+    "guide": {
+      "author": "Spids_Rzufik",
+      "id": 409062,
+      "modified": "2026-12-01T21:20:56+00:00",
+      "votes": 2
+    },
+    "lang": "pl",
+    "name": "GN Francesca",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409062"
+  },
+  {
+    "guide": {
+      "author": "McTrevor79",
+      "id": 409060,
+      "modified": "2026-12-01T18:53:26+00:00",
+      "votes": 0
+    },
+    "lang": "en",
+    "name": "Oinker Crimes",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409060"
+  },
+  {
+    "guide": {
+      "author": "HeyxCcloudwIrene",
+      "id": 409058,
+      "modified": "2026-12-01T05:57:18+00:00",
+      "votes": 1
+    },
+    "lang": "zh-cn",
+    "name": "诱饵双存双爆",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409058"
+  },
+  {
+    "guide": {
+      "author": "curinga75",
+      "id": 409056,
+      "modified": "2026-12-01T03:47:57+00:00",
+      "votes": 1
+    },
+    "lang": "pt-BR",
+    "name": "eist",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409056"
+  },
+  {
+    "guide": {
+      "author": "A5EN5I5",
+      "id": 409054,
+      "modified": "2026-11-30T22:07:51+00:00",
+      "votes": 0
+    },
+    "lang": "pl",
+    "name": "Zniewolenie z Iwo i Ardalem",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409054"
+  },
+  {
+    "guide": {
+      "author": "stellinka",
+      "id": 409050,
+      "modified": "2026-11-30T19:11:27+00:00",
+      "votes": 2
+    },
+    "lang": "en",
+    "name": "112026",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409050"
+  },
+  {
+    "guide": {
+      "author": "Iamwitcherger",
+      "id": 409051,
+      "modified": "2026-11-30T18:21:12+00:00",
+      "votes": 0
+    },
+    "lang": "ru",
+    "name": "Кровавые деньги",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409051"
+  },
+  {
+    "guide": {
+      "author": "Qcento",
+      "id": 409049,
+      "modified": "2026-11-30T17:21:11+00:00",
+      "votes": 5
+    },
+    "lang": "en",
+    "name": "IT'S A GREAT DAY FOR FLAME WORSHIPPERS",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409049"
+  },
+  {
+    "guide": {
+      "author": "Milhann",
+      "id": 409044,
+      "modified": "2026-11-29T22:12:03+00:00",
+      "votes": 1
+    },
+    "lang": "es",
+    "name": "Frío Blanco",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409044"
+  },
+  {
+    "guide": {
+      "author": "MetallicDanny",
+      "id": 409042,
+      "modified": "2026-11-29T18:46:07+00:00",
+      "votes": 6
+    },
+    "lang": "ru",
+    "name": "🌧️Ренфри Дождь | Renfri Rain☔",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409042"
+  },
+  {
+    "guide": {
+      "author": "Zwejjj",
+      "id": 409041,
+      "modified": "2026-11-29T16:42:16+00:00",
+      "votes": 2
+    },
+    "lang": "ru",
+    "name": "Стабильная Ассимка",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409041"
+  },
+  {
+    "guide": {
+      "author": "GOSU..",
+      "id": 409036,
+      "modified": "2026-11-29T13:33:45+00:00",
+      "votes": 1
+    },
+    "lang": "ko",
+    "name": "Tatterwing, Ragh Nar Roog(찢어진 날개,라그나루그)",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409036"
+  },
+  {
+    "guide": {
+      "author": "Mot_ka",
+      "id": 409034,
+      "modified": "2026-11-29T11:36:10+00:00",
+      "votes": 1
+    },
+    "lang": "ru",
+    "name": "Генри Порабощение",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409034"
+  },
+  {
+    "guide": {
+      "author": "MAKRUK",
+      "id": 409030,
+      "modified": "2026-11-29T02:39:07+00:00",
+      "votes": 1
+    },
+    "lang": "en",
+    "name": "NORTHERN REALMS All-Knights Deck",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409030"
+  },
+  {
+    "guide": {
+      "author": "JorgedoTaverna",
+      "id": 409028,
+      "modified": "2026-11-29T00:23:14+00:00",
+      "votes": 0
+    },
+    "lang": "pt-BR",
+    "name": "Carapaça",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409028"
+  },
+  {
+    "guide": {
+      "author": "raghav47i",
+      "id": 409026,
+      "modified": "2026-11-28T23:01:08+00:00",
+      "votes": 0
+    },
+    "lang": "en",
+    "name": "Double Salamander",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409026"
+  },
+  {
+    "guide": {
+      "author": "curinga75",
+      "id": 409024,
+      "modified": "2026-11-28T17:25:26+00:00",
+      "votes": 3
+    },
+    "lang": "pt-BR",
+    "name": "Dinheiro Sujo",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/guides/409024"
+  },
+  {
+    "guide": {
       "author": "GAMIXEL",
       "id": 409021,
       "modified": "2026-11-28T15:30:09+00:00",
@@ -52,7 +688,7 @@
       "author": "궨트에타라신지",
       "id": 409015,
       "modified": "2026-11-28T06:18:45+00:00",
-      "votes": 0
+      "votes": -3
     },
     "lang": "ko",
     "name": "메아리투생",
@@ -82,18 +718,6 @@
     "name": "Onslaught",
     "source": "community",
     "url": "https://www.playgwent.com/decks/guides/409011"
-  },
-  {
-    "guide": {
-      "author": "Deyfre",
-      "id": 409008,
-      "modified": "2026-11-27T16:11:51+00:00",
-      "votes": 0
-    },
-    "lang": "en",
-    "name": "Northern Witchers",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/409008"
   },
   {
     "guide": {
@@ -134,18 +758,6 @@
   {
     "guide": {
       "author": "curinga75",
-      "id": 409002,
-      "modified": "2026-11-27T02:14:07+00:00",
-      "votes": 1
-    },
-    "lang": "pt-BR",
-    "name": "Enxame de Aracnas",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/409002"
-  },
-  {
-    "guide": {
-      "author": "curinga75",
       "id": 408993,
       "modified": "2026-11-26T21:03:27+00:00",
       "votes": 2
@@ -169,34 +781,10 @@
   },
   {
     "guide": {
-      "author": "curinga75",
-      "id": 408991,
-      "modified": "2026-11-26T15:12:11+00:00",
-      "votes": 1
-    },
-    "lang": "pt-BR",
-    "name": "Nekker",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/408991"
-  },
-  {
-    "guide": {
-      "author": "GOSU..",
-      "id": 408990,
-      "modified": "2026-11-26T14:55:23+00:00",
-      "votes": 1
-    },
-    "lang": "ko",
-    "name": "ADA (아다)",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/408990"
-  },
-  {
-    "guide": {
       "author": "The_Jack_Sparrow",
       "id": 408989,
       "modified": "2026-11-26T12:51:22+00:00",
-      "votes": 1
+      "votes": 2
     },
     "lang": "en",
     "name": "Renfri's Ogroids",
@@ -208,7 +796,7 @@
       "author": "MetallicDanny",
       "id": 408978,
       "modified": "2026-11-25T16:28:29+00:00",
-      "votes": 3
+      "votes": 6
     },
     "lang": "ru",
     "name": "🏹Амбуш Эльфы | Ambush Elves",
@@ -244,7 +832,7 @@
       "author": "90andramed",
       "id": 408967,
       "modified": "2026-11-25T00:04:16+00:00",
-      "votes": 1
+      "votes": 2
     },
     "lang": "ru",
     "name": "Ведьмачья сила",
@@ -268,24 +856,12 @@
       "author": "curinga75",
       "id": 408961,
       "modified": "2026-11-24T17:55:50+00:00",
-      "votes": 1
+      "votes": 2
     },
     "lang": "pt-BR",
     "name": "construto",
     "source": "community",
     "url": "https://www.playgwent.com/decks/guides/408961"
-  },
-  {
-    "guide": {
-      "author": "curinga75",
-      "id": 408960,
-      "modified": "2026-11-24T17:53:34+00:00",
-      "votes": 1
-    },
-    "lang": "pt-BR",
-    "name": "nekker",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/408960"
   },
   {
     "guide": {
@@ -298,18 +874,6 @@
     "name": "Melitele",
     "source": "community",
     "url": "https://www.playgwent.com/decks/guides/408959"
-  },
-  {
-    "guide": {
-      "author": "curinga75",
-      "id": 408957,
-      "modified": "2026-11-24T17:47:28+00:00",
-      "votes": 1
-    },
-    "lang": "pt-BR",
-    "name": "sigvald",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/408957"
   },
   {
     "guide": {
@@ -361,18 +925,6 @@
   },
   {
     "guide": {
-      "author": "curinga75",
-      "id": 408953,
-      "modified": "2026-11-23T22:57:11+00:00",
-      "votes": 1
-    },
-    "lang": "pt-BR",
-    "name": "Fome Opressora",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/408953"
-  },
-  {
-    "guide": {
       "author": "Summeroid",
       "id": 408952,
       "modified": "2026-11-23T20:49:27+00:00",
@@ -394,18 +946,6 @@
     "name": "BRINGING BACK AN ABSOLUTE BANGER",
     "source": "community",
     "url": "https://www.playgwent.com/decks/guides/408949"
-  },
-  {
-    "guide": {
-      "author": "curinga75",
-      "id": 408831,
-      "modified": "2026-11-23T15:57:09+00:00",
-      "votes": 2
-    },
-    "lang": "pt-BR",
-    "name": "Chacina",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/408831"
   },
   {
     "guide": {
@@ -484,7 +1024,7 @@
       "author": "MetallicDanny",
       "id": 408931,
       "modified": "2026-11-22T15:30:43+00:00",
-      "votes": 6
+      "votes": 11
     },
     "lang": "ru",
     "name": "🩹GN Self-Wound|Накер Исцеления🐻",
@@ -496,7 +1036,7 @@
       "author": "_OnlyOne_",
       "id": 408925,
       "modified": "2026-11-21T16:18:49+00:00",
-      "votes": 0
+      "votes": 1
     },
     "lang": "ru",
     "name": "Натиск",
@@ -580,7 +1120,7 @@
       "author": "matroskingoo",
       "id": 408905,
       "modified": "2026-11-20T18:10:34+00:00",
-      "votes": 0
+      "votes": -1
     },
     "lang": "en",
     "name": "Lavk assimilation",
@@ -733,22 +1273,10 @@
   },
   {
     "guide": {
-      "author": "curinga75",
-      "id": 408884,
-      "modified": "2026-11-18T22:41:46+00:00",
-      "votes": 0
-    },
-    "lang": "pt-BR",
-    "name": "schirrú",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/408884"
-  },
-  {
-    "guide": {
       "author": "Morelse",
       "id": 408882,
       "modified": "2026-11-18T20:46:55+00:00",
-      "votes": 2
+      "votes": 3
     },
     "lang": "en",
     "name": "DOUBLE MADOC & PHOENIX | Relentless Control & Carr",
@@ -973,18 +1501,6 @@
   },
   {
     "guide": {
-      "author": "curinga75",
-      "id": 408841,
-      "modified": "2026-11-16T03:54:44+00:00",
-      "votes": 3
-    },
-    "lang": "pt-BR",
-    "name": "eist",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/408841"
-  },
-  {
-    "guide": {
       "author": "Gogramat",
       "id": 408838,
       "modified": "2026-11-15T22:17:22+00:00",
@@ -1130,18 +1646,6 @@
   {
     "guide": {
       "author": "curinga75",
-      "id": 408797,
-      "modified": "2026-11-13T17:05:27+00:00",
-      "votes": 0
-    },
-    "lang": "pt-BR",
-    "name": "nekker elfos",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/408797"
-  },
-  {
-    "guide": {
-      "author": "curinga75",
       "id": 406608,
       "modified": "2026-11-13T17:04:12+00:00",
       "votes": 1
@@ -1276,7 +1780,7 @@
       "author": "MetallicDanny",
       "id": 408766,
       "modified": "2026-11-11T15:52:22+00:00",
-      "votes": 5
+      "votes": 10
     },
     "lang": "ru",
     "name": "👾Beer Ruehin | Пивной Рюхин🐝",
@@ -1324,7 +1828,7 @@
       "author": "90andramed",
       "id": 408754,
       "modified": "2026-11-11T00:41:14+00:00",
-      "votes": 0
+      "votes": 1
     },
     "lang": "ru",
     "name": "Наследие Сорокопутки",
@@ -1366,18 +1870,6 @@
     "name": "자연의 선물",
     "source": "community",
     "url": "https://www.playgwent.com/decks/guides/408745"
-  },
-  {
-    "guide": {
-      "author": "dazzlar97",
-      "id": 408736,
-      "modified": "2026-11-10T00:37:31+00:00",
-      "votes": 1
-    },
-    "lang": "en",
-    "name": "Madoc Meme Bombs",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/408736"
   },
   {
     "guide": {
@@ -1540,7 +2032,7 @@
       "author": "MetallicDanny",
       "id": 408714,
       "modified": "2026-11-08T15:34:47+00:00",
-      "votes": 10
+      "votes": 15
     },
     "lang": "ru",
     "name": "🐱Koschey Thrive | Кащей Симбиоз🐂",
@@ -1744,7 +2236,7 @@
       "author": "MetallicDanny",
       "id": 408673,
       "modified": "2026-11-06T15:23:27+00:00",
-      "votes": 12
+      "votes": 17
     },
     "lang": "ru",
     "name": "🕍Девоушен Храм | Dev Temple🗡️",
@@ -1924,7 +2416,7 @@
       "author": "MetallicDanny",
       "id": 408631,
       "modified": "2026-11-03T17:49:47+00:00",
-      "votes": 17
+      "votes": 22
     },
     "lang": "ru",
     "name": "⛓️Пораба Иво | Enslave Ivo✊",
@@ -2152,7 +2644,7 @@
       "author": "MetallicDanny",
       "id": 408573,
       "modified": "2026-10-29T18:00:12+00:00",
-      "votes": 15
+      "votes": 20
     },
     "lang": "ru",
     "name": "🤵 Аристократы | Aristocrats 🤢",
@@ -2560,7 +3052,7 @@
       "author": "MetallicDanny",
       "id": 408481,
       "modified": "2026-10-23T16:51:42+00:00",
-      "votes": 11
+      "votes": 14
     },
     "lang": "ru",
     "name": "😱Shupe SY | Лавк Синдикат💰",
@@ -2776,7 +3268,7 @@
       "author": "MAKRUK",
       "id": 408431,
       "modified": "2026-10-20T04:38:18+00:00",
-      "votes": 0
+      "votes": 1
     },
     "lang": "en",
     "name": "Mahakam Forge Dwarves Deck",
@@ -2788,7 +3280,7 @@
       "author": "MetallicDanny",
       "id": 408423,
       "modified": "2026-10-19T16:24:35+00:00",
-      "votes": 11
+      "votes": 12
     },
     "lang": "ru",
     "name": "🎯GN Arbalests | Арбалетчики🛡️",
@@ -3208,7 +3700,7 @@
       "author": "MAKRUK",
       "id": 408329,
       "modified": "2026-10-13T11:53:51+00:00",
-      "votes": 0
+      "votes": 1
     },
     "lang": "en",
     "name": "Dun Banner & BS Commando Deck",
@@ -3232,7 +3724,7 @@
       "author": "MetallicDanny",
       "id": 408334,
       "modified": "2026-10-13T09:17:01+00:00",
-      "votes": 11
+      "votes": 12
     },
     "lang": "ru",
     "name": "🥟GN Traps | Накер Ловушки🧝",
@@ -3508,7 +4000,7 @@
       "author": "Coric808",
       "id": 396824,
       "modified": "2026-10-09T06:02:18+00:00",
-      "votes": 9
+      "votes": 8
     },
     "lang": "en",
     "name": "General Nuisance Soldier (Old)",
@@ -3532,7 +4024,7 @@
       "author": "MetallicDanny",
       "id": 408263,
       "modified": "2026-10-08T15:57:37+00:00",
-      "votes": 23
+      "votes": 24
     },
     "lang": "ru",
     "name": "🏰Toussaint | Туссент🍷",
@@ -3616,7 +4108,7 @@
       "author": "Coric808",
       "id": 408239,
       "modified": "2026-10-07T09:27:16+00:00",
-      "votes": 5
+      "votes": 6
     },
     "lang": "en",
     "name": "5x Leader Ability",
@@ -3628,7 +4120,7 @@
       "author": "nax1ngyu",
       "id": 408237,
       "modified": "2026-10-07T07:45:42+00:00",
-      "votes": -2
+      "votes": -3
     },
     "lang": "zh-cn",
     "name": "怀柔兼济",
@@ -3664,7 +4156,7 @@
       "author": "Qcento",
       "id": 408234,
       "modified": "2026-10-06T23:02:52+00:00",
-      "votes": 15
+      "votes": 14
     },
     "lang": "en",
     "name": "SHIELDS GOT A HUGE BUFF IN THE NEW PATCH",
@@ -10540,7 +11032,7 @@
       "author": "Oversad",
       "id": 406767,
       "modified": "2026-07-08T14:20:05+00:00",
-      "votes": 3
+      "votes": 4
     },
     "lang": "ru",
     "name": "Злой листик",
@@ -12520,7 +13012,7 @@
       "author": "MetallicDanny",
       "id": 406422,
       "modified": "2026-06-17T07:10:45+00:00",
-      "votes": 20
+      "votes": 19
     },
     "lang": "ru",
     "name": "🏹 Hyper control | Гиперконтроль",
@@ -12658,18 +13150,6 @@
     "name": "Imposter",
     "source": "community",
     "url": "https://www.playgwent.com/decks/guides/406370"
-  },
-  {
-    "guide": {
-      "author": "curinga75",
-      "id": 406368,
-      "modified": "2026-06-13T20:36:52+00:00",
-      "votes": 0
-    },
-    "lang": "pt-BR",
-    "name": "Gelo Branco",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/406368"
   },
   {
     "guide": {
@@ -17428,7 +17908,7 @@
       "author": "MetallicDanny",
       "id": 405338,
       "modified": "2026-04-12T14:02:19+00:00",
-      "votes": 22
+      "votes": 21
     },
     "lang": "ru",
     "name": "🗡Солдаты НГ | NG Soldiers🛡",
@@ -18580,7 +19060,7 @@
       "author": "stellinka",
       "id": 405105,
       "modified": "2026-03-30T19:02:14+00:00",
-      "votes": 4
+      "votes": 3
     },
     "lang": "en",
     "name": "032026",
@@ -19756,7 +20236,7 @@
       "author": "MetallicDanny",
       "id": 404792,
       "modified": "2026-03-07T15:16:25+00:00",
-      "votes": 37
+      "votes": 36
     },
     "lang": "ru",
     "name": "♿️ Пораба 6 | Enslave 6 ✊",
@@ -21100,7 +21580,7 @@
       "author": "MAROVVVAK",
       "id": 404560,
       "modified": "2026-02-21T13:36:13+00:00",
-      "votes": 9
+      "votes": 8
     },
     "lang": "ru",
     "name": "🌞 Двойной Мадук Сара Ивасик",
@@ -25648,7 +26128,7 @@
       "author": "MetallicDanny",
       "id": 403755,
       "modified": "2025-12-29T07:21:59+00:00",
-      "votes": 69
+      "votes": 70
     },
     "lang": "ru",
     "name": "❄️Wild Hunt | Дикая Охота",
@@ -26704,7 +27184,7 @@
       "author": "Unbrokendraenei",
       "id": 403474,
       "modified": "2025-12-12T18:13:43+00:00",
-      "votes": 8
+      "votes": 7
     },
     "lang": "en",
     "name": "Universal soldiers",
@@ -27256,7 +27736,7 @@
       "author": "Qcento",
       "id": 403371,
       "modified": "2025-12-05T23:03:01+00:00",
-      "votes": 6
+      "votes": 5
     },
     "lang": "en",
     "name": "THE BEST WAY TO PLAY CULTISTS RIGHT NOW",
@@ -37261,18 +37741,6 @@
   },
   {
     "guide": {
-      "author": "_OnlyOne_",
-      "id": 401483,
-      "modified": "2025-08-02T13:52:24+00:00",
-      "votes": 2
-    },
-    "lang": "ru",
-    "name": "Бодрость",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/401483"
-  },
-  {
-    "guide": {
       "author": "裸ノ大将",
       "id": 401480,
       "modified": "2025-08-02T04:04:04+00:00",
@@ -38422,18 +38890,6 @@
     "name": "Грегор Илья",
     "source": "community",
     "url": "https://www.playgwent.com/decks/guides/401249"
-  },
-  {
-    "guide": {
-      "author": "_OnlyOne_",
-      "id": 401248,
-      "modified": "2025-07-18T15:04:33+00:00",
-      "votes": 0
-    },
-    "lang": "ru",
-    "name": "Пожилая бухта star",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/401248"
   },
   {
     "guide": {
@@ -40441,18 +40897,6 @@
   },
   {
     "guide": {
-      "author": "curinga75",
-      "id": 400774,
-      "modified": "2025-06-18T19:51:17+00:00",
-      "votes": 0
-    },
-    "lang": "pt-BR",
-    "name": "Dinheiro Sujo",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400774"
-  },
-  {
-    "guide": {
       "author": "stellinka",
       "id": 400771,
       "modified": "2025-06-18T16:02:29+00:00",
@@ -40522,18 +40966,6 @@
     "name": "Тайник",
     "source": "community",
     "url": "https://www.playgwent.com/decks/guides/400747"
-  },
-  {
-    "guide": {
-      "author": "_OnlyOne_",
-      "id": 400746,
-      "modified": "2025-06-16T16:02:34+00:00",
-      "votes": 0
-    },
-    "lang": "ru",
-    "name": "Богатей",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400746"
   },
   {
     "guide": {
@@ -41134,450 +41566,6 @@
     "name": "Ruehin062025",
     "source": "community",
     "url": "https://www.playgwent.com/decks/guides/400592"
-  },
-  {
-    "guide": {
-      "author": "Dauren1992",
-      "id": 400586,
-      "modified": "2025-06-05T11:57:21+00:00",
-      "votes": 1
-    },
-    "lang": "ru",
-    "name": "Накер щиты PaintMyDeath / GN shields",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400586"
-  },
-  {
-    "guide": {
-      "author": "lerio2",
-      "id": 400591,
-      "modified": "2025-06-05T09:12:33+00:00",
-      "votes": 5
-    },
-    "lang": "en",
-    "name": "Gregory Midrange Firesworn W/Sesames",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400591"
-  },
-  {
-    "guide": {
-      "author": "alkso",
-      "id": 400590,
-      "modified": "2025-06-05T08:23:25+00:00",
-      "votes": -1
-    },
-    "lang": "ru",
-    "name": "NILFGAARD EVIL",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400590"
-  },
-  {
-    "guide": {
-      "author": "ogrim16",
-      "id": 400589,
-      "modified": "2025-06-05T06:12:57+00:00",
-      "votes": 2
-    },
-    "lang": "ru",
-    "name": "Золотой Какер",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400589"
-  },
-  {
-    "guide": {
-      "author": "SGameArt",
-      "id": 400582,
-      "modified": "2025-06-04T18:04:27+00:00",
-      "votes": -3
-    },
-    "lang": "ru",
-    "name": "Порабощение",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400582"
-  },
-  {
-    "guide": {
-      "author": "MaksiSoloTryhard",
-      "id": 400580,
-      "modified": "2025-06-04T16:57:26+00:00",
-      "votes": 2
-    },
-    "lang": "zh-cn",
-    "name": "100 percent win rate Cambodian meta",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400580"
-  },
-  {
-    "guide": {
-      "author": "Erotic_Turtle",
-      "id": 400576,
-      "modified": "2025-06-04T09:00:47+00:00",
-      "votes": 0
-    },
-    "lang": "en",
-    "name": "Otkell burst - Discard Package",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400576"
-  },
-  {
-    "guide": {
-      "author": "ZimOfFarSig",
-      "id": 400571,
-      "modified": "2025-06-04T03:10:58+00:00",
-      "votes": 9
-    },
-    "lang": "en",
-    "name": "Tier 0 T.Infantry Roegner!",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400571"
-  },
-  {
-    "guide": {
-      "author": "supremezrx",
-      "id": 400572,
-      "modified": "2025-06-04T03:04:22+00:00",
-      "votes": 0
-    },
-    "lang": "en",
-    "name": "Eist Tuirseach",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400572"
-  },
-  {
-    "guide": {
-      "author": "PedroJawa",
-      "id": 400565,
-      "modified": "2025-06-03T16:20:17+00:00",
-      "votes": 2
-    },
-    "lang": "en",
-    "name": "Baralho dos Vampetas",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400565"
-  },
-  {
-    "guide": {
-      "author": "MetallicDanny",
-      "id": 400564,
-      "modified": "2025-06-03T16:16:13+00:00",
-      "votes": 28
-    },
-    "lang": "ru",
-    "name": "Classic Thrive | Классический Симбиоз",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400564"
-  },
-  {
-    "guide": {
-      "author": "stellinka",
-      "id": 400562,
-      "modified": "2025-06-03T15:28:13+00:00",
-      "votes": 2
-    },
-    "lang": "en",
-    "name": "dwarves042025",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400562"
-  },
-  {
-    "guide": {
-      "author": "Randalekobold",
-      "id": 400560,
-      "modified": "2025-06-03T14:29:00+00:00",
-      "votes": 0
-    },
-    "lang": "ru",
-    "name": "HIHIHHAHA",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400560"
-  },
-  {
-    "guide": {
-      "author": "Dauren1992",
-      "id": 400559,
-      "modified": "2025-06-03T13:53:54+00:00",
-      "votes": 0
-    },
-    "lang": "ru",
-    "name": "Ренфри Улула Orocko / Renfri Ulula",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400559"
-  },
-  {
-    "guide": {
-      "author": "HopeGozen",
-      "id": 400558,
-      "modified": "2025-06-03T09:47:57+00:00",
-      "votes": 2
-    },
-    "lang": "ru",
-    "name": "Skyrim",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400558"
-  },
-  {
-    "guide": {
-      "author": "lerio2",
-      "id": 400556,
-      "modified": "2025-06-03T07:00:48+00:00",
-      "votes": 11
-    },
-    "lang": "en",
-    "name": "Koshchey Scenario W/Betsy",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400556"
-  },
-  {
-    "guide": {
-      "author": "MaximusAvrelius",
-      "id": 400554,
-      "modified": "2025-06-02T23:42:52+00:00",
-      "votes": 1
-    },
-    "lang": "ru",
-    "name": "Spring Equinox",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400554"
-  },
-  {
-    "guide": {
-      "author": "MetallicDanny",
-      "id": 400533,
-      "modified": "2025-06-02T14:44:43+00:00",
-      "votes": 25
-    },
-    "lang": "ru",
-    "name": "Temerian Infantry | Темерская пехота",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400533"
-  },
-  {
-    "guide": {
-      "author": "Dauren1992",
-      "id": 400526,
-      "modified": "2025-06-02T05:05:45+00:00",
-      "votes": 2
-    },
-    "lang": "ru",
-    "name": "Эльфы сценарий jjsonnya / Elfs scenario",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400526"
-  },
-  {
-    "guide": {
-      "author": "Olyviaa",
-      "id": 400516,
-      "modified": "2025-06-01T16:03:48+00:00",
-      "votes": 2
-    },
-    "lang": "en",
-    "name": "Neverland",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400516"
-  },
-  {
-    "guide": {
-      "author": "MoomWalk",
-      "id": 400512,
-      "modified": "2025-06-01T12:19:13+00:00",
-      "votes": -1
-    },
-    "lang": "ru",
-    "name": "Побуждение к действию",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400512"
-  },
-  {
-    "guide": {
-      "author": "WitcherOFRock",
-      "id": 400501,
-      "modified": "2025-05-30T21:46:55+00:00",
-      "votes": 2
-    },
-    "lang": "en",
-    "name": "CROW FATHER SWARM",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400501"
-  },
-  {
-    "guide": {
-      "author": "relazz",
-      "id": 400500,
-      "modified": "2025-05-30T19:27:03+00:00",
-      "votes": -6
-    },
-    "lang": "ru",
-    "name": "Кошка девочка",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400500"
-  },
-  {
-    "guide": {
-      "author": "kaifarikvamp",
-      "id": 400499,
-      "modified": "2025-05-30T18:59:08+00:00",
-      "votes": -1
-    },
-    "lang": "ru",
-    "name": "Лавк джекпот",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400499"
-  },
-  {
-    "guide": {
-      "author": "kaifarikvamp",
-      "id": 400498,
-      "modified": "2025-05-30T18:57:23+00:00",
-      "votes": 0
-    },
-    "lang": "ru",
-    "name": "Джекпот доброта",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400498"
-  },
-  {
-    "guide": {
-      "author": "Pedrych0",
-      "id": 400493,
-      "modified": "2025-05-30T09:02:19+00:00",
-      "votes": 1
-    },
-    "lang": "ru",
-    "name": "Ловушечки",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400493"
-  },
-  {
-    "guide": {
-      "author": "zancanaro",
-      "id": 400492,
-      "modified": "2025-05-30T02:40:28+00:00",
-      "votes": 3
-    },
-    "lang": "pt-BR",
-    "name": "unexpected thrive",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400492"
-  },
-  {
-    "guide": {
-      "author": "Louyark",
-      "id": 400491,
-      "modified": "2025-05-30T01:17:33+00:00",
-      "votes": 0
-    },
-    "lang": "en",
-    "name": "Armored thrive monsters",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400491"
-  },
-  {
-    "guide": {
-      "author": "MetallicDanny",
-      "id": 400489,
-      "modified": "2025-05-29T14:44:57+00:00",
-      "votes": 13
-    },
-    "lang": "ru",
-    "name": "Милл | Mill",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400489"
-  },
-  {
-    "guide": {
-      "author": "stellinka",
-      "id": 400488,
-      "modified": "2025-05-29T12:39:24+00:00",
-      "votes": 5
-    },
-    "lang": "en",
-    "name": "Onslaught 052025",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400488"
-  },
-  {
-    "guide": {
-      "author": "Sherinka",
-      "id": 400487,
-      "modified": "2025-05-29T12:13:46+00:00",
-      "votes": 0
-    },
-    "lang": "en",
-    "name": "Я ваєвал",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400487"
-  },
-  {
-    "guide": {
-      "author": "UnItalianoVero",
-      "id": 400484,
-      "modified": "2025-05-29T09:25:13+00:00",
-      "votes": 0
-    },
-    "lang": "ru",
-    "name": "Pazienza",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400484"
-  },
-  {
-    "guide": {
-      "author": "lerio2",
-      "id": 400482,
-      "modified": "2025-05-29T08:10:23+00:00",
-      "votes": 4
-    },
-    "lang": "en",
-    "name": "Enslave 6 Specials Feat. Sarah and Johnny",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400482"
-  },
-  {
-    "guide": {
-      "author": "alkso",
-      "id": 400478,
-      "modified": "2025-05-28T20:24:34+00:00",
-      "votes": 0
-    },
-    "lang": "ru",
-    "name": "NO LOSE DECK",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400478"
-  },
-  {
-    "guide": {
-      "author": "Gurox70x",
-      "id": 400477,
-      "modified": "2025-05-28T20:10:29+00:00",
-      "votes": 2
-    },
-    "lang": "en",
-    "name": "DEADEYE AMBUSH PRO RANK",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400477"
-  },
-  {
-    "guide": {
-      "author": "裸ノ大将",
-      "id": 400476,
-      "modified": "2025-05-28T18:06:34+00:00",
-      "votes": 0
-    },
-    "lang": "ja",
-    "name": "Ogroid's best partner/syanna",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400476"
-  },
-  {
-    "guide": {
-      "author": "SoltysZadupia",
-      "id": 400473,
-      "modified": "2025-05-28T16:32:19+00:00",
-      "votes": 0
-    },
-    "lang": "pl",
-    "name": "Mahakamska kuźnia",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/guides/400473"
   },
   {
     "lang": "en",
@@ -42717,9 +42705,13 @@
   },
   {
     "lang": "en",
-    "name": "Spotter Spam no BS",
+    "name": "Spotter Spam no Battle Stations",
     "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/51995123482221afc8255947156966b0"
+    "url": "https://www.playgwent.com/decks/51995123482221afc8255947156966b0",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/2hWTugcvO8c"
+    }
   },
   {
     "lang": "en",
@@ -43419,7 +43411,7 @@
     "lang": "en",
     "name": "Kimbolt Adda Temple Draug",
     "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/769eb88f1e801bb101d136d2ff5d78ea"
+    "url": "https://www.playgwent.com/decks/90ee71544213c34bb4bfc1dde7e379b8"
   },
   {
     "lang": "en",
@@ -43723,17 +43715,17 @@
     "lang": "en",
     "name": "Henselt's Pride",
     "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/07bde04bcdd763d8005b68c8b4551d2c",
+    "url": "https://www.playgwent.com/decks/a07e7a27a0835e7be87f58a6870b43d8",
     "video": {
       "lang": "en",
-      "url": "https://youtu.be/ayGq0oIPeJw"
+      "url": "https://youtu.be/-8KPD5lkWuo"
     }
   },
   {
     "lang": "en",
     "name": "Henselt's Pride",
     "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/1f35405b98c26a5102f4771248b97c06"
+    "url": "https://www.playgwent.com/decks/7e12279e983aa3cd92e2d3130c8528c7"
   },
   {
     "lang": "en",
@@ -43948,8 +43940,14 @@
     "url": "https://www.playgwent.com/decks/16e69cbab0271599f1628c0cecb74b4f",
     "video": {
       "lang": "en",
-      "url": "https://youtu.be/EgD8ZeEs6o0"
+      "url": "https://youtu.be/R1g-Pfn8Gvw"
     }
+  },
+  {
+    "lang": "en",
+    "name": "Renfri Discard Kambi",
+    "source": "shinmiri2",
+    "url": "https://www.playgwent.com/decks/d0b8d49651b792af25045ede3696969e"
   },
   {
     "lang": "en",
@@ -44082,6 +44080,16 @@
     "name": "Otkell 4x Freya Seagulls Funeral",
     "source": "shinmiri2",
     "url": "https://www.playgwent.com/decks/af463bf1fc4022d418919e9c74776630"
+  },
+  {
+    "lang": "en",
+    "name": "Bearmasters Phoenix Tempest Compass",
+    "source": "shinmiri2",
+    "url": "https://www.playgwent.com/decks/c56e750575e4c735a8a3bc9cfbeb0745",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/rv3KUc6ZmCY"
+    }
   },
   {
     "lang": "en",
@@ -44410,6 +44418,12 @@
     "name": "Tempo Discard Compass Hen Gaidth",
     "source": "shinmiri2",
     "url": "https://www.playgwent.com/decks/07cd7e85ccd263ee3dcaaf42093b3e95"
+  },
+  {
+    "lang": "en",
+    "name": "Ulula Dagur Fulmar Junod",
+    "source": "shinmiri2",
+    "url": "https://www.playgwent.com/decks/e1483d0833172fdaa6bed9b971e8efb6"
   },
   {
     "lang": "en",
@@ -45132,6 +45146,12 @@
     "name": "Dwarves GN",
     "source": "shinmiri2",
     "url": "https://www.playgwent.com/decks/45373acbb9d0179047a3819f6695eb3d"
+  },
+  {
+    "lang": "en",
+    "name": "Dwarves GN",
+    "source": "shinmiri2",
+    "url": "https://www.playgwent.com/decks/b8c582c538bf5f37490afc1caf3a2c3c"
   },
   {
     "lang": "en",
@@ -45922,6 +45942,80 @@
       "lang": "en",
       "url": "https://youtu.be/dCt3yjBHHZA"
     }
+  },
+  {
+    "lang": "en",
+    "name": "Renfri Discard Kambi",
+    "source": "shinmiri2",
+    "url": "https://www.playgwent.com/decks/d0b8d49651b792af25045ede3696969e"
+  },
+  {
+    "lang": "en",
+    "name": "Renfri Discard Kambi",
+    "source": "shinmiri2",
+    "url": "https://www.playgwent.com/decks/05d2103fa1c1424c1773c7e73865179c"
+  },
+  {
+    "lang": "en",
+    "name": "Fulmar Rain Betsy Flaminica Compass",
+    "source": "shinmiri2",
+    "url": "https://www.playgwent.com/decks/6a5ad4208719c607b3ecf9cfdeaa2710"
+  },
+  {
+    "lang": "en",
+    "name": "Rain Storm Rioghan Fulmar Compass",
+    "source": "shinmiri2",
+    "url": "https://www.playgwent.com/decks/c1a0991945e054287a489215ad7c0e77"
+  },
+  {
+    "lang": "en",
+    "name": "Rain Storm Rioghan Fulmar Compass",
+    "source": "shinmiri2",
+    "url": "https://www.playgwent.com/decks/e3a152ca5eac1b8350c59d0e29b5ddf6"
+  },
+  {
+    "lang": "en",
+    "name": "Fulmar Dagur Rain Ulula",
+    "source": "shinmiri2",
+    "url": "https://www.playgwent.com/decks/3512f779aa27a48fd64cdbbcd848e7c9"
+  },
+  {
+    "lang": "en",
+    "name": "Fulmar Dagur Rain Ulula",
+    "source": "shinmiri2",
+    "url": "https://www.playgwent.com/decks/ba21c79d188ead07a23db76eda298f7f"
+  },
+  {
+    "lang": "en",
+    "name": "Cursed Temple Draug",
+    "source": "shinmiri2",
+    "url": "https://www.playgwent.com/decks/90ee71544213c34bb4bfc1dde7e379b8"
+  },
+  {
+    "lang": "en",
+    "name": "Henselt's Pride",
+    "source": "shinmiri2",
+    "url": "https://www.playgwent.com/decks/a07e7a27a0835e7be87f58a6870b43d8",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/-8KPD5lkWuo"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Spotter Spam no Battle Stations",
+    "source": "shinmiri2",
+    "url": "https://www.playgwent.com/decks/51995123482221afc8255947156966b0",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/2hWTugcvO8c"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "GN Dwarves Armory",
+    "source": "shinmiri2",
+    "url": "https://www.playgwent.com/decks/b8c582c538bf5f37490afc1caf3a2c3c"
   },
   {
     "lang": "en",
@@ -49348,338 +49442,6 @@
     "url": "https://www.playgwent.com/decks/7c80c18aa18191c1431e024d4b7d9857"
   },
   {
-    "lang": "en",
-    "name": "Renfri Rain Storm Beasts",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/26e75abc90fc000264935907b1d01d91"
-  },
-  {
-    "lang": "en",
-    "name": "Renfri Discard Kambi",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/16e69cbab0271599f1628c0cecb74b4f",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/EgD8ZeEs6o0"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Shupe Lippy Compass Snowdrop",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/cc34363896b2f57cc446ffb833c28d2b",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/qQePTUkrUpA"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Sihil Tyr Bran Compass",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/c435e10c31a222cafd80b6c7ab3d529d",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/txLCJwyD_Os"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "RNR Ulula Hammond",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/af583457c81157152104c385c6672dfe"
-  },
-  {
-    "lang": "en",
-    "name": "Dracoturtle RNR Kaer Trolde",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/58bafc6082964c4b75c1992bda57e4e9"
-  },
-  {
-    "lang": "en",
-    "name": "Otkell Protectors Offering to the Sea",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/eecbb1e2d97fb69b435d909bf77272c5",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/Vpyc_r-_fQ0"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Otkell Protectors Offering to the Sea",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/ccd306fd02badcc749d4b044209775b4"
-  },
-  {
-    "lang": "en",
-    "name": "Shupe Lippy Master Mirror",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/89b5547692f3d46b7007edad8a125f69"
-  },
-  {
-    "lang": "en",
-    "name": "Meve Inspired Non-Devo",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/9304f1b312a2c5e32d39592f741d3605",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/W9WUkdF_3BQ"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Temple Devotion Siege",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/da21015aa116cb0502bff9d49ef0efb7"
-  },
-  {
-    "lang": "en",
-    "name": "Duelers Sigi Viraxas",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/0803ed7569e70d7cd6bb658101368564"
-  },
-  {
-    "lang": "en",
-    "name": "Ornate Censer 2x Yen Wombo Combo",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/c618c583f0aac7d8a33b1c82059504b9"
-  },
-  {
-    "lang": "en",
-    "name": "Ornate Censer 2x Yen Wombo Combo",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/3f19edafea6034c8f5f4f28ffc33a14a"
-  },
-  {
-    "lang": "en",
-    "name": "Viy",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/96052adf2cde32a7b17e17d93922e75a",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/GY1dyU7VMYQ"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Deathwish Succubus Siegfried",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/38519050f28eac53443762035f095317"
-  },
-  {
-    "lang": "en",
-    "name": "Deathwish Miruna GN Necrotome",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/96086e928cab4194ed55ac847e0fa29a"
-  },
-  {
-    "lang": "en",
-    "name": "Vampires Non-Devo Eskel",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/404c4bc45e48e7ffdacb6273ce944196",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/XIyeG--tXE0"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Ogroids Thrive",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/871f27edef265f95faffafe79c0b7dca"
-  },
-  {
-    "lang": "en",
-    "name": "Constructs Ivar Heatwave",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/80371c4b9faa05b2e2257f9634c35c5a",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/BL81ccSCIl8"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Renfri Cosimo",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/adb44d17fb95e134fe0adf26db5fd315"
-  },
-  {
-    "lang": "en",
-    "name": "Renfri Rience Slave Infantries",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/f5619c13f63d1727bf1d4eff270264ea"
-  },
-  {
-    "lang": "en",
-    "name": "Shupe Soldiers Artifacts",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/a31a1d168117c52d40133f64fdbcb1f0"
-  },
-  {
-    "lang": "en",
-    "name": "Allgod False Ciri Control",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/5f75143aceb711205be36cd1d67b16e9",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/9vIp8CQrxBU"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Allgod False Ciri Control",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/a877c577f69d383943bf436521e0fc86"
-  },
-  {
-    "lang": "en",
-    "name": "Clog Renew",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/389a0bbcff3e81b517f797aaf2d44903"
-  },
-  {
-    "lang": "en",
-    "name": "Clog Renew",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/1c666733dfd618711cabaaac917d3763"
-  },
-  {
-    "lang": "en",
-    "name": "Knight Challengers Germain",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/853c8a906d3337233ee0b05689e4b702",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/UHYb32j9iC8"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Assimilate Shaelmaar Coup Sergeant",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/054a943865a28ad538f3e331abc6c7cd"
-  },
-  {
-    "lang": "en",
-    "name": "Assimilate Shaelmaar Coup Sergeant",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/a8804b2bf1ea678c7d4685685c4e9b5e"
-  },
-  {
-    "lang": "en",
-    "name": "Dwarf Swarm Eskel",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/a09b3b420939c167f855c1b65057250d"
-  },
-  {
-    "lang": "en",
-    "name": "GN Harmony Maraal",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/998fc9497ec47278ea1060b4b3e99899",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/bM1oJKPQqvQ"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "GN Harmony Maraal",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/dac5930a5846036b120b534e4290fd07"
-  },
-  {
-    "lang": "en",
-    "name": "GN Harmony Etriel Muirlega",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/3c27cccb498a6ef78adcdfcdcc198fb8"
-  },
-  {
-    "lang": "en",
-    "name": "Harmony Quarixis Pavko",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/45cbb3b5ba5f746bce649c8dba78edad"
-  },
-  {
-    "lang": "en",
-    "name": "4x Harvest Yennefer Illusionist",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/415738010695702127a38573f3cfb599",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/jns3fGroiH0"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Dwarves Swarm Control",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/a1cca87d35b801991a01ed60cc030773"
-  },
-  {
-    "lang": "en",
-    "name": "Dwarves Armor Control",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/68c76be75732a49820f05f2866de4fc0"
-  },
-  {
-    "lang": "en",
-    "name": "Traps Devotion Isengrim Trapmaker",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/75edcb18ff5d16686b1a056f7752de8c"
-  },
-  {
-    "lang": "en",
-    "name": "Renfri Handbuff",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/9d63d7598d0caee6bab90854943f46c9"
-  },
-  {
-    "lang": "en",
-    "name": "Inspirational Ballad Filavandrel RNR",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/4d874d7c466f1aef4fa171bf2b3a870a"
-  },
-  {
-    "lang": "en",
-    "name": "Sesames Control",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/ddf660c43384c7caba110eb75f2e5f59"
-  },
-  {
-    "lang": "en",
-    "name": "Sesames Cleaver Casimir",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/759a8baeebc515b7ddbb04bd1be1309c",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/U85nGCWGRI4"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Yago Midrange Bounty",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/0b9d1c97bfb8e18fb9fa29397e1e1197"
-  },
-  {
-    "lang": "en",
-    "name": "Yago Midrange Self-Poison",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/d436fa15afad50e139476cbdf7cbc2d0",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/gQnIOvlgnFE"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Infinite Fireswarm Gregory",
-    "source": "shinmiri2",
-    "url": "https://www.playgwent.com/decks/76a7e2a47349973191a6b8011228a7b5"
-  },
-  {
     "lang": "ru",
     "name": "Накер Реликты",
     "source": "metallic-danny",
@@ -51615,6 +51377,36 @@
   },
   {
     "lang": "ru",
+    "name": "Заклятия Белки",
+    "source": "metallic-danny",
+    "url": "https://www.playgwent.com/decks/6e0d11ecf3461cf9f6585f8eb7de0664"
+  },
+  {
+    "lang": "ru",
+    "name": "Проклятые Адда",
+    "source": "metallic-danny",
+    "url": "https://www.playgwent.com/decks/64cd6490c324e79cada956b3083d3f85"
+  },
+  {
+    "lang": "ru",
+    "name": "Алладины (фан)",
+    "source": "metallic-danny",
+    "url": "https://www.playgwent.com/decks/91c083ebfdfaf8c6075fbe3206ff7e6b"
+  },
+  {
+    "lang": "ru",
+    "name": "Ведьмаки Скеллиге",
+    "source": "metallic-danny",
+    "url": "https://www.playgwent.com/decks/5db29959d7b45ce005a96de467b05b4a"
+  },
+  {
+    "lang": "ru",
+    "name": "Преступления",
+    "source": "metallic-danny",
+    "url": "https://www.playgwent.com/decks/15eab01119e020c8b604643d20dcc2d1"
+  },
+  {
+    "lang": "ru",
     "name": "Накер Арбалетчики",
     "source": "metallic-danny",
     "url": "https://www.playgwent.com/decks/29fc599d848aaa036a978cc003f53ed8",
@@ -52050,7 +51842,7 @@
     "url": "https://www.playgwent.com/decks/d054f8cf02764d0b0115b741cbcab656",
     "video": {
       "lang": "ru",
-      "url": "https://youtu.be/u10lFutrqqU"
+      "url": "https://youtu.be/DV7s_Vx_7KU"
     }
   },
   {
@@ -52080,7 +51872,7 @@
     "url": "https://www.playgwent.com/decks/9b483a2943a26455d87e80e8bd596e2f",
     "video": {
       "lang": "ru",
-      "url": "https://youtu.be/C9NIph9TqKA"
+      "url": "https://youtu.be/Cbkpp5XccmU"
     }
   },
   {
@@ -63085,596 +62877,6 @@
   },
   {
     "lang": "ru",
-    "name": "Ренфри Нильфы",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/547abd769eee1650ffc547b8d6641687",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/Om19483-ijU"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Банды Синдиката",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/bd69d43f705b9316b2aeac8b2f11774b",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/uTHfyI7Ava0"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Девоушен Ширру",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/91ad6bad51048488968be7f9b1f95f4e",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/Laq0ijMUk44"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Солдаты Нильфгаарда",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/9aca02fb102a6c6971a9c7a21b77ae59",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/8pn_T5UYSbA"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Демавенд Девоушен Север",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/917e971976ec4fc3766f2099bae6f7e6",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/CY6hMflf2Pk"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Кимбольт Девоушен Осада",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/5c648e9725cc1b732d44c66f7e9dccf1",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/2j8Y0_cbQPc"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Кимбольт Девоушен Проклятые",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/5a376b13bb352bfd94c00e66ccf152ad",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/NO28Wu667HE"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Ведьмаки Скеллиге",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/acdc5e77e2594c20f7c9f0cd82a6c5ce",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/4lXPO6qMyOw"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Амбуш Рагнарёк",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/46f628298613a050fbd6f1a2300b999c",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/qLsPDzMkTnM"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Ренфри Звери",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/26e75abc90fc000264935907b1d01d91",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/DqxG1JyJJrQ"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Краснолюды",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/fa8875bb247fa2a5cdc633fd805dbef9",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/jMYf5TZfsUg"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Ахеронтия",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/ca5509acd6d1841615ab05600feb83f6",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/78kA0F4JQuA"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Мидрейндж Ширру",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/951e86ec02f60d2638892cb417fb5c6b",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/8XPgqx0Sf4U"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Мидрейндж Краснолюды",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/02d431d88e0879273e20e1ae330174a1",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/4Zotm0Mzad8"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Листик Гезрас",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/1c7b8c39528d76e03c85e047cf2485d8",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/srDt1feAMOc"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Набеги",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/06ebeaba1be019a695a60f3c1be1dbaa",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/z9lcMsuxttM"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Накер Щиточки",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/29e5ef4d14285ca8924c9d8b62642059",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/bIaCQkQcyqQ"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Лавк Нильфы",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/e2ac148c7e0a94ca899fd20e85f0b3cb",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/yChvW740Gls"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Пираты Компас",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/13819ab1c26d0dfdeca789f858b3d697",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/UsdgeViDC7E"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Вий",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/b02f2c8678ce5d585ce37e423ab81140",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/uOkZEWTf35o"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Симбиоз Кащей",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/3858ee82258a571f0614daf555250423",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/g2XVI-GwltM"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Ренфри Сбросы",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/d9fb7f66073dbbefe06bc532199439d9",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/EPnbh7Iznys"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Преступления",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/9072dedbfd57c22e66c6e08fc006bdf0",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/rSEp2h4ykSM"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Мидрейндж Дани",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/209fc0605b4a9759c915e6106d89aed2",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/EMMojpFBNuA"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Мелитэле",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/5c2f49291e45af222fda399a1d7d21de",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/DEmhqFFa7bg"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Цинтрийская Стража",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/c46711a8e7bbcbc6e8520d960e8fb7e5",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/XkeCN3iPhM8"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Аристократы",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/c1ce1f8f2f8676544b1659f8c7f4deec",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/u3csEYt6WKs"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Мидрейндж Ассимиляция",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/00c1f532e5b0e7841f90958ba76fa102",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/jjHkrFQtJxo"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Тактики Ассимиляция",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/49c37781cef971a767fbea57561035c2",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/WuQYXmjCYiY"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Рваное Крыло",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/8990e5ee274adf9c3d8f5a2cdc016001",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/3pqG4N2RZKk"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Дикая Охота",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/24f771116b229ed16cccae0fed5085c7",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/Njn37Xi0CDg"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Туссент Рыцари",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/0c61e4adff33a70e777c01d313771d9f",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/Th2a_X4ZwTM"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Гармония",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/437465797de22876b34bd2b757273ccf",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/GJfSd-FFsj4"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Плоды Контроль",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/af241dd35f8f16b025587d948b8b1157",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/5kotpJY9GgI"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Исцеления Откелль",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/6829454e7ecd1067fecc8ed4f40f4fd9",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/jonz3LcptOw"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Самоурон",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/d659d161e884b410df6a2183269015b5",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/074VV2lW7Uo"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Хэндбафф",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/516c8cc930ba5ea323edd1457a436f14",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/oZQmILeIF2Q"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Мадук Драконы",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/2009b3c37cf1fc28ed78fea6c3ee8f87",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/SzS6HZGxoJk"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Пивные Рыцари",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/a6e486de3b88095a1b26944ddd92d38d",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/qjVSj0CtrR0"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Воодушевление Мэва",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/9304f1b312a2c5e32d39592f741d3605",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/mV21YbWYAXY"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Джекпот Яго",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/df23765f3f3658a724bfbe708b31326c",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/JLRrvjewVOI"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Накер Альбрых",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/6144b840c643c42f9e204b5b95716292",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/U8Vs7emFz4k"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Накер Трутни",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/d8bdb97b343c4f8f65401c94441874c1",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/i9DZYGDV0PU"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Накер Плоды",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/1ce635e2e7ce7bb88c8140e59a627c4f",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/pcZ2SK8MjqQ"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Ведьмаки Севера",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/6069fefac62edbc84c314cf992c026af",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/IUwOEwYfYXM"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Кольгрим",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/c603b115c10a1dd38b028de41c261c03",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/Y7U9Cp3I8hk"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Вампиры",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/0ecf97fab86445d752ccacffac52a3bb",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/X0-HmgyqU34"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Сигилль Камби",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/f252aade03d03228c1f33e3fd4c6f0dc",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/s2e2SW7eOHw"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Двойной Сценарий Белок",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/dd98b37d9a31f124a0a89fcd3e2f6ee7",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/oiEgym-9gsk"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Дети Огня",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/ad1cb43bb67434947c60113b60833e71",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/DptkUsofoXA"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Накер Баунти",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/ce5f8d7a2ebeaec40d734dd08fc26f5c",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/ZLLWJS0ravY"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Огры Симбиоз",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/5c20ee45ddf200cdbc422ce3982f3f35",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/n8s_drwxa4o"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Завещания",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/b72cd992977d9c2845a26d2c3b042d4e",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/bAuiOo4xW_M"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Мидрейндж Сове",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/3b3865d0480965546fdd7ead9a48b144",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/TpuThkpAgwc"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Накер Самоурон",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/9517590fc714bd780d2bf46a05048173",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/u10lFutrqqU"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Алхимия",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/0e5f3474c28253ac4332302139051bac",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/7RV-8cUkbWU"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Накер Жрицы",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/76e7f9861df1b448184a059693372d7d",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/KB2Sle9N4bI"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Жрицы",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/3544421dd79cd92fcba6efd333fc8a22",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/tosdULxlBJQ"
-    }
-  },
-  {
-    "lang": "ru",
-    "name": "Двойной Роше",
-    "source": "metallic-danny",
-    "url": "https://www.playgwent.com/decks/3e81be55c8a5805723cc172e3693e02f",
-    "video": {
-      "lang": "ru",
-      "url": "https://youtu.be/tGwOZ-K_pFo"
-    }
-  },
-  {
-    "lang": "ru",
     "name": "Дикая Охота",
     "source": "metallic-danny",
     "url": "https://www.playgwent.com/decks/guides/399656"
@@ -64368,6 +63570,446 @@
     "name": "Горожане",
     "source": "metallic-danny",
     "url": "https://www.playgwent.com/decks/guides/396206"
+  },
+  {
+    "lang": "en",
+    "name": "Assimilate Weekly Series | First Match Is Perfect Wholesome Genius Strategy",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/1ffa4a006399780d645d552035420c35",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/zgYhbL_sEWc"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Monsters vs NR card game",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/7a8c7298a3e0ca1315e8d5d576e7d77d",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/J_MScCt37uo"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "FULMAR ULULA DAGUR - I COOKED A LITTLE TOO HARD",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/3512f779aa27a48fd64cdbbcd848e7c9",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/MmDmAaFn5l4"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "FULMAR ULULA DAGUR - I COOKED A LITTLE TOO HARD",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/ba21c79d188ead07a23db76eda298f7f",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/MmDmAaFn5l4"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "This Deck is Special",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/bed56acd1e4802b85b5d451ad4063762",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/5K8w6eh5aw8"
+    }
+  },
+  {
+    "lang": "ru",
+    "name": "Гвинт Гайд. Керриовер вороны. Guide. Kar kar",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/7eebca9bbdfeb4b9c5240be70f2ebcef",
+    "video": {
+      "lang": "ru",
+      "url": "https://youtu.be/aoiB0hC_Jdw"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Milling & Stealing - My First Offensive Crime of This Season!",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/18821eac5f91ca1e4bb3609861158d94",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/nQQ5Km_bv_Q"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "The Best Evil Deck Nilfgaard Mill | First And Third Match Mastermind Play",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/de84c28ff9cae9cc7453ffc9061cb588",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/sKWUcpDSxM0"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "The Best Evil Deck Nilfgaard Mill | First And Third Match Mastermind Play",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/790a71681fa14b77d1f8cd20107bd90f",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/sKWUcpDSxM0"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Sihil Transform Wins the Round",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/d5c5411f553e01869efa497302ad7024",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/Z6jnzxrXZgw"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "I CROWS EVERYWERE!!!! FEAT KAMBI",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/7edda5eba5a7c6abee6944a9c6f93a6b",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/tzJcpq0Xbb0"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Rise of Toxic Northern Mage - The Balance Council Made It Happen!",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/4276a56cb17cfeb42c9182725b318f30",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/elzKO5H03IU"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "SPOTTERS DECKBUFF IS A GREAT NG DECK!",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/51995123482221afc8255947156966b0",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/2hWTugcvO8c"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Nilfgaard Midrange Deck Trio Witcher With Ciri | Not Too Shabby At All",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/b57d79f1377a51218261e036ab4cfa72",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/cRQjcVgMDUw"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Nilfgaard Midrange Deck Trio Witcher With Ciri | Not Too Shabby At All",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/90a1dd4a8b7179822adfd30f64c7f001",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/cRQjcVgMDUw"
+    }
+  },
+  {
+    "lang": "ru",
+    "name": "Совместный гайд Babushka-Zombie. Абуз томимых. Collab Guide. Thirsty Dame Abuse",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/ff9c13f192730a66f8b6482acec67e98",
+    "video": {
+      "lang": "ru",
+      "url": "https://youtu.be/lgcm0UuueRM"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Gwintowe Wyzwania : Miszmasz Deck xD - NG ‐ Taktyczna Decyzja",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/663e28331bd1ba33a0469db69cfb8969",
+    "video": {
+      "lang": "pl",
+      "url": "https://youtu.be/SRiFNbUaJqk"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "I THIS DECK IS ABSOLUTELY BROKEN",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/b78d2b875ae83965887fab78660c30ad",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/dVr59N_Gj5Q"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "SUNNY DAYS AHEAD FOR NILFGAARD",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/22d63f5d3706ea8d7e004b5454ce7730",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/M57iv0EFFto"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Special Card Spam Wins Games",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/bed56acd1e4802b85b5d451ad4063762",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/q4oB0PBGlUk"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Greedy Thrive Reworked - Improved Control For Better Consistency!",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/3411214f88d88cda4de6f9ff6dd88ac9",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/zuKe4poqEDQ"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "RISE OF STOCKPILE HENSELT",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/a07e7a27a0835e7be87f58a6870b43d8",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/-8KPD5lkWuo"
+    }
+  },
+  {
+    "lang": "ja",
+    "name": "なぜ今『武器庫』なのか？『ゴールデン・ネッカー』型アーマーバフの圧倒的テンポ力！",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/dc718516f97b98a3200b17014779f096",
+    "video": {
+      "lang": "ja",
+      "url": "https://youtu.be/5yW_Vfqpuoc"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Wild Hunt Frost With Another Perspective | Lilith's Omen Double Point Slam",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/2b93051f93d81120494a86832d8360c6",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/E4Kc6z08wA4"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "2650+ FIRESWORN DECK GUIDE WITH NEW MICROPHONE",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/eaf75e52c1a493b9cc372b3e8686aa68",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/Nz5m8_FOcAs"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "I YENNEFER ARACHAS SWARM COMBO",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/01a5cf93b67534fa043397cfdb058568",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/yoekeqSOfGk"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Contructs and Cerys Pointslam",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/dce67c0ce5e729b5e45003786017b7cd",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/Izb87DEJ3Ww"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Rioghan & Kambi - Disrupting the Opponent's Strategy at the Perfect Moment!",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/0db60c618f52e552f0397c88a66a8441",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/-irP1OHQNbc"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "KAMBI RENFRI DISCARD",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/d0b8d49651b792af25045ede3696969e",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/R1g-Pfn8Gvw"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Skellige Witcher Still Strong But Can Be Awkward Because of Adrenaline",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/ab60d448176ed6dcf3684275eee1f0d2",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/d-2RdHlIkQE"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Beasts and echo Cards",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/feee87d07dfcf5bfc4f32e7e5266324e",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/K2JC9no9tBE"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Adda & Draug - Ultimate Cursed Package That Nobody Wants to Face!",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/19c35eb57ebe3210af68732273c1b353",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/6i01_VZvqQs"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Scoiatael symbiosis vs NR Card Game",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/fba67b73b46d3e6d156873bae745c18e",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/xV0lLMnv4Es"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Scoiatael symbiosis vs NR Card Game",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/44fc194e1952bc2660029427e1ea7f74",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/xV0lLMnv4Es"
+    }
+  },
+  {
+    "lang": "ru",
+    "name": "Долгожданные осадки-коровки Нильфов / The Long-Awaited Nylfgaard Siege machines",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/5ecbf758ab21bbbe6ec8a1b3dffa1bfb",
+    "video": {
+      "lang": "ru",
+      "url": "https://youtu.be/MJfffvr-zCI"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Syndicate Witch Hunter Placing Bounty On Opponents | Control And Point Slam Deck",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/fff84a99ca1af9a4998cf63563719b68",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/hpzSOTmbD-8"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Extra Video Nilfgaard Aeronslave | Always Pushing But Not Too Overcommit",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/7676bcd0c395bdb5b5238f1acd206fcb",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/X72AWrvwTP4"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Buffed Ivo and Sihil",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/f39a5cd7e6ead237c61695c6e869366c",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/_OdxCZD7zps"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Aggressive Frost Dominance With Unseen Elder - Easy 2-0 Victory!",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/8fae849c66f052cfdac5402609831d5d",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/hff9ikdnKl8"
+    }
+  },
+  {
+    "lang": "ja",
+    "name": "準備の手間が一気に消える『ゴールデン・ネッカー』型の雨嵐デッキの圧倒的テンポ力",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/ec848d20a752ca0a2b67b4a7dc65d2b7",
+    "video": {
+      "lang": "ja",
+      "url": "https://youtu.be/QYRTEsQRYDk"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Relaxing Scoia`Tael Hand Buff Deck | Some Greed And Pointslam To Win",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/b0624181aa641f8d5eac2b0e264bf015",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/r8Gmx1pHXC0"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Gwintowe Wyzwania : Podwójny Dagon To Najlepsza Kontra Na NG - MO ‐ Niepohamowany Głód",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/768f0f5c2f3f8ce8ddd513be0e422f38",
+    "video": {
+      "lang": "pl",
+      "url": "https://youtu.be/7UspyLMlLcw"
+    }
+  },
+  {
+    "lang": "ru",
+    "name": "Совместный гайд Julia-Leiman. Джекпот преданный. Collab Guide. Jackpot",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/7ae9c136e0de3020b1ea2326e237f039",
+    "video": {
+      "lang": "ru",
+      "url": "https://youtu.be/RI7C1LfANkg"
+    }
+  },
+  {
+    "lang": "en",
+    "name": "Arnaghad & Geralt - Follow Up Episode of My Favorite Witcher Duo!",
+    "source": "community",
+    "url": "https://www.playgwent.com/decks/b40040e151b3e345ce65eb421167999d",
+    "video": {
+      "lang": "en",
+      "url": "https://youtu.be/RRe7ry-t9jE"
+    }
   },
   {
     "lang": "en",
@@ -86467,436 +86109,6 @@
     "video": {
       "lang": "en",
       "url": "https://youtu.be/c5oMoxVnu3U"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "SHUPE LIPPY IS SO SATISFYING",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/cc34363896b2f57cc446ffb833c28d2b",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/b0MO8_KXfOE"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Third Match Is Really Devastating | I Just Wanna Relax Playing Monster Thrive",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/343eb90c069ae1751db1b311cb9e7113",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/S15eTNga0qg"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Scoiatael symbiosis vs NR Card Game25120212",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/09e16f3c630b4142a47d38dcb2a46c94",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/Js5yZ-2DUAc"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Scoiatael symbiosis vs NR Card Game25120212",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/d80f8091e79e91e6566cc976af59b176",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/Js5yZ-2DUAc"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Bearmaster Beasts Seems Surprisingly Good! (Skellige Rage of the Sea Deck)",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/ce8f25ae8c5435e55e30e983aea768ce",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/YkVAsRkbUAk"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Vampire Season Begins - Caranthir For Maximum Efficiency!",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/0bbe6bc46921566f5cf6bd0f8158c45e",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/0utRHl26DX4"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Monsters & Syndicate | Arachas Swarm & Hidden Cache Kikimore Warrior Idarran Decks",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/ab5bd7e49bb226285cc67f305950c3ae",
-    "video": {
-      "lang": "pl",
-      "url": "https://youtu.be/6EyKF7BB27Q"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Monsters & Syndicate | Arachas Swarm & Hidden Cache Kikimore Warrior Idarran Decks",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/87dc1300b29e36755dc7c4ee8a0afcfd",
-    "video": {
-      "lang": "pl",
-      "url": "https://youtu.be/6EyKF7BB27Q"
-    }
-  },
-  {
-    "lang": "ja",
-    "name": "最強の『寒波』到来！",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/d462e281e19dfe830a4cd40ed80fe252",
-    "video": {
-      "lang": "ja",
-      "url": "https://youtu.be/wJRF3VsfGJs"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "First Match Is Really Insane! What Are The Odds Shupe Able To Do That Move?",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/dae0d1a905af30269a816733c208af9d",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/l20tbMTOVno"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Mutagen for 8-prov Cards",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/8e114e1d8e17b102e2334413c8fda6a0",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/xuWD3NA5b0E"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Henselt & Decoy Stockpile - Most Broken Setup Right Now!",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/6279df3e5ecf8d7ef60bbd1fdafe612f",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/zJ78hzyBfFs"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "NERFS CAN'T STOP TEMPLE SIEGE NR FROM BEING STRONG AND FUN!",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/00dedc34cddc8a4c02a4a291bed0c83b",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/pu2FDM2nlGs"
-    }
-  },
-  {
-    "lang": "ja",
-    "name": "最強エンジン！『ティボル』を採用した貴族デッキがWWW",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/0f44c1d5e779d0908f8fd264058aaf5d",
-    "video": {
-      "lang": "ja",
-      "url": "https://youtu.be/JMIwP6ovXM4"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Lets Play Some Wild Hunt Because Nithral Got Power Buff",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/8886cc4b8f2468afd4c40caab4b96a1f",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/ZejSHoM3oE8"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Zero Thinning Clog Deck That Delivers Pure Kolgrim Justice!",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/6279df3e5ecf8d7ef60bbd1fdafe612f",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/_IRvW0LFEC4"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Does Eredin Buff Make GN Frost Playable? (Monsters White Frost Deck)",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/b322d8598b96293ba0e2b0825203f86d",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/th4kRnbC3vk"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Neutral Assimialte MEME",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/1fd9f20f6050186b17d2ba610b9fa0e4",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/MIO0-hAk7Q4"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Skellige witcher Renfri vs Card Game25113011",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/29b171cdcd338c663f49718a51d9d03d",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/CAOWzRABWfk"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Skellige witcher Renfri vs Card Game25112823",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/29b171cdcd338c663f49718a51d9d03d",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/CWafQM2-Gqk"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Skellige witcher Renfri vs Card Game25112418",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/29b171cdcd338c663f49718a51d9d03d",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/td-Fa2AgFTQ"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "PLAGUE MAIDEN LARA DORREN - A NEW WAY TO PLAY DEATHWISH AND SWARM",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/4632149cb3751627a60764c45856b9ba",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/QO9Q1Cmjc1s"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Nilfgaard Aristocrats Deck With Rosa & Edna @var_4ttre To Make More Joachim!",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/18687712f1e499b14c59c8e79bfb1476",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/K7icoMCCknY"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Dagon's deathwish: comeback! Monsters vs NR card game25120121",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/2cc2a03aae491f5751e1c685e55d2946",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/lE7HAl4xTJc"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Cintrian Pointslam are Crazy",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/125731307b2612a7b853e738275767bb",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/b7G98ljhqNQ"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Frost Dominance - Most Reliable & Consistent Deck For Climbing!",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/8b7e9d0b280a84baec74e1818a564b6a",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/yECvupXj6Pc"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "PENITENT IS A LEGIT LILIT'S OMEN TARGET NOW",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/61b8980d98c7d37327f0f8754c6cc96d",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/FaZWFdx48K0"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Skellige Warrior Come Back This Season | Big Body And Damaging Opponent",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/5a310fc4f3064af890da3861120e92bf",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/4GFnafVZPqo"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Sove & Lippy Turns Constructs Into Absolute Killers!",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/904491ddd4b71065efe7179aa9a51c3b",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/S503yZ4t2w4"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "I Like Stealing Aerondight ! Nilfgaard Midrange Pile | Improvise - Adapt - Overcome Series",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/54edcfde9ffec716faf05bceefbf75f2",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/aGRxythKOdM"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Scoia`Tael Elf Ambush With Ragh Nar Roog | Vernossiel Loves This",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/1342f7c955602baa4b5d672bf2c8aafd",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/zSHLIc3g1-4"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Gwintowe Wyzwania : Krasnoludzki Napad - ST - Mahaksamska Kuźnia",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/805192586a9909f48da83f76bec55d4e",
-    "video": {
-      "lang": "pl",
-      "url": "https://youtu.be/DHXnyDa-xgk"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Simple Might! Ogroid Monsters vs NR card game25112713",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/ab20dde92c33ffa7b6cbeff715600c3b",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/Zs7-1Ej3RKM"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Simple Might! Ogroid Monsters vs NR card game25112713",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/9dda9302f283c86c132a3c9db6ddc93f",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/Zs7-1Ej3RKM"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "I'm Pushing Round 1 Like Northern Realm Madman | Nilfgaard Aeronslave With Ardal & Henry",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/a20097d99a689e20adf22f8f0791160d",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/SWUTQJRLJRU"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Rainfarn & Kingslayer - My Strongest Mill Creation So Far!",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/d43eb0962ddf8553f9ed236b6432a2f7",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/e6ty2CQPFgc"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Nilfgaard Shupe Soldiers vs NR witcher Card Game25112914",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/c1053dc8c4f63bb3cf67e4712aaed458",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/t_Uzf1PhSTA"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Nilfgaard Shupe Soldiers vs NR witcher Card Game25112914",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/7737429dd6b5b9608910805ed7e3981a",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/t_Uzf1PhSTA"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Weekly Assimilate Series Breaking Opponent's Heart With Their Own Deck",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/ae45cbd6e2d3642916f125bbb9c602b0",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/wapPF7hRzAM"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "SIHIL IS MORE COMPLEX THAN IT SEEMS, BC RECOMMENDATIONS IN DESCRIPTION",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/c435e10c31a222cafd80b6c7ab3d529d",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/txLCJwyD_Os"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Spawn Deadeyes and Use Vernossiel",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/c50a291899f17ab2542bae6394c19f3b",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/ThQDT6uhVtE"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Temerian Infantry Still Rocks! (Northern Realms Stockpile Deck)",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/60e9ffaa6ecafdedfbaaa7c1f177ec1a",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/cpon6ne-XW4"
-    }
-  },
-  {
-    "lang": "en",
-    "name": "Dagur & Sihil Raid - The Most Oppressive Raid Setup Yet!",
-    "source": "community",
-    "url": "https://www.playgwent.com/decks/63ef9a059dde9f71b31d3392ff0592e1",
-    "video": {
-      "lang": "en",
-      "url": "https://youtu.be/bkKKCZ4-ENU"
     }
   }
 ]
