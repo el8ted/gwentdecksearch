@@ -23,11 +23,11 @@ const SHINMIRI_HEADER =
   'Faction,Leader,Deck Name,Deck Link,Alternate Version,Alternate Description,Youtube video,Last Edited,'
 const shinmiriRow = (name: string, hash: string, video = '') =>
   `MO,Arachas Swarm,${name},https://www.playgwent.com/en/decks/${hash},,,${video},12/5/2025,`
-/** A `get` serving no guides, the given Shinmiri2 CSV per tab, an empty MetallicDanny sheet, and these tab lists. */
+/** A `get` serving one guide outside the window, the given Shinmiri2 CSV per tab, an empty MetallicDanny sheet, and these tab lists. */
 const sheets =
   (csvByGid: Record<string, string>, tabs = TABS) =>
   async (url: string) => {
-    if (url.includes('/api/guides/')) return JSON.stringify({ guides: [] })
+    if (url.includes('/api/guides/')) return JSON.stringify({ guides: [guide(0, '2020-01-01T00:00:00+00:00')] })
     if (url.endsWith('/htmlview')) return tabs
     const gid = /gid=(\d+)/.exec(url)?.[1] ?? ''
     return url.includes('1h4m0zh') ? (csvByGid[gid] ?? SHINMIRI_HEADER) : 'header\n'
@@ -110,25 +110,43 @@ describe('collectEntries', () => {
   })
 
   it('pages through the guide listing until a page is short', async () => {
-    // Arrange: a full page of recent guides, then one more
+    // Arrange: a full page of recent guides, then one more and an old one
     const requested: string[] = []
     const get = async (url: string) => {
       requested.push(url)
       if (!url.includes('/api/guides/')) return url.endsWith('/htmlview') ? TABS : 'header\n'
-      const full = url.includes('/offset/0/')
-      const ids = full ? Array.from({ length: 500 }, (_, i) => i) : [500]
-      return JSON.stringify({ guides: ids.map((id) => guide(id, '2026-10-01T00:00:00+00:00')) })
+      const guides = url.includes('/offset/0/')
+        ? Array.from({ length: 500 }, (_, i) => guide(i, '2026-10-01T00:00:00+00:00'))
+        : [guide(500, '2026-10-01T00:00:00+00:00'), guide(501, '2020-01-01T00:00:00+00:00')]
+      return JSON.stringify({ guides })
     }
 
     // Act
     const { listed } = await collectEntries(get, noLinks, NOW)
 
     // Assert
-    expect(listed).toBe(501)
+    expect(listed).toBe(502)
     expect(requested.filter((u) => u.includes('/api/guides/'))).toEqual([
       'https://www.playgwent.com/en/decks/api/guides/offset/0/limit/500',
       'https://www.playgwent.com/en/decks/api/guides/offset/500/limit/500',
     ])
+  })
+
+  it('stops with an error when the listing ends inside the window, as a page cut short does', async () => {
+    // Arrange: a full page of recent guides, then an empty page
+    const get = async (url: string) => {
+      if (!url.includes('/api/guides/')) return url.endsWith('/htmlview') ? TABS : 'header\n'
+      const guides = url.includes('/offset/0/')
+        ? Array.from({ length: 500 }, (_, i) => guide(i, '2026-10-01T00:00:00+00:00'))
+        : []
+      return JSON.stringify({ guides })
+    }
+
+    // Act
+    const run = collectEntries(get, noLinks, NOW)
+
+    // Assert
+    await expect(run).rejects.toThrow('ended after 500 guides, all inside the window')
   })
 
   it("lists a sheet's main decks, then its patch tabs' decks, and reports what the tabs add and how many have videos", async () => {
