@@ -87,6 +87,12 @@ export async function collectEntries(
     listed.push(...page)
     if (page.length < LISTING_PAGE || page.every((g) => g.modified < sinceIso)) break
   }
+  // The listing reaches back years, so ending inside the window means a page came back short (seen 2026-12-19).
+  if ((listed.at(-1)?.modified ?? sinceIso) >= sinceIso) {
+    throw new Error(
+      `The guide listing ended after ${listed.length} guides, all inside the window; a page was cut short`,
+    )
+  }
 
   const sheetsSince = monthsBefore(now, windows.sheets)
   const sheetEntries: DeckEntry[] = []
