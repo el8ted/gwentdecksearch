@@ -461,5 +461,75 @@
     ],
     "gwent": ["Mist3er665"],
     "skip": true
+  },
+  {
+    "channels": [
+      {
+        "id": "UCZdcIa6UWKgo-nPXamxX6Ig",
+        "lang": "de",
+        "title": "KaFu"
+      }
+    ],
+    "gwent": ["Kafucc"]
+  },
+  {
+    "channels": [
+      {
+        "id": "UC8sz4LXtlgMu8scnowdbz0w",
+        "lang": "ru",
+        "title": "Artem Ostrovlyanchik"
+      }
+    ],
+    "gwent": ["Artem.Klyq"]
+  },
+  {
+    "channels": [
+      {
+        "id": "UCwkDjhyownhuKALymlrAqkw",
+        "lang": "en",
+        "title": "Chicmen"
+      }
+    ],
+    "gwent": ["chicmen"]
+  },
+  {
+    "channels": [
+      {
+        "id": "UCh9m-5TcD_iIRDPHAMMJDMw",
+        "lang": "pl",
+        "title": "Balderos"
+      }
+    ],
+    "gwent": ["Balderros"]
+  },
+  {
+    "channels": [
+      {
+        "id": "UC-a7zIzMFMf0vzL3ZatyElQ",
+        "lang": "ru",
+        "title": "Morph_2003"
+      }
+    ],
+    "gwent": ["Morph_2003"]
+  },
+  {
+    "channels": [
+      {
+        "id": "UCL5ehoL6ZhAYkGGyGqw3vEw",
+        "lang": "pl",
+        "title": "Maciej Gwintownik"
+      }
+    ],
+    "gwent": ["Maciek_Lewinski"]
+  },
+  {
+    "channels": [
+      {
+        "id": "UCHH7S_pPKHPyz1I-BzIe8hA",
+        "lang": "pl",
+        "title": "The_Milanista"
+      }
+    ],
+    "gwent": ["Milanista_99"]
   }
 ]
