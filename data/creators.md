@@ -4,48 +4,49 @@ Gwent creators whose YouTube videos link decks on Gwent Deck Search. Each deck f
 (▶ name) and links the video. Please support them: watch, subscribe, drop by a stream.
 
 A Gwent ID is listed only once confirmed, by the creator or from their own videos; search finds the creator by it too.
+It links to their playgwent.com profile, which shows nothing if they keep it private.
 Creators can fix their names or opt out with the
 [I'm a creator](https://github.com/el8ted/gwentdecksearch/issues/new?template=5-creator.yml) form.
 
 | Channel | Gwent ID | Cards in | Decks |
 |---|---|---|---:|
-| [Dosen Casual Gamer](https://www.youtube.com/channel/UCKKHVP4M8kpfQez1HUPO5bQ) | DosenCasualGamer | EN | 326 |
-| [shinmiri2](https://www.youtube.com/channel/UCZhWZdKjn0e3ctyVZxsMkKQ) | shinmiri2 | EN | 275 |
-| [Gaming Genius](https://www.youtube.com/channel/UCtiGK48LB7tHIesiUpkTigA) | Gaming_Genius | EN | 265 |
-| [Metallic Danny](https://www.youtube.com/channel/UCSd7Hn8MDbilJqdpfc7UyFg) | MetallicDanny | RU | 211 |
+| [Dosen Casual Gamer](https://www.youtube.com/channel/UCKKHVP4M8kpfQez1HUPO5bQ) | [DosenCasualGamer](https://www.playgwent.com/profile/DosenCasualGamer) | EN | 326 |
+| [shinmiri2](https://www.youtube.com/channel/UCZhWZdKjn0e3ctyVZxsMkKQ) | [shinmiri2](https://www.playgwent.com/profile/shinmiri2) | EN | 275 |
+| [Gaming Genius](https://www.youtube.com/channel/UCtiGK48LB7tHIesiUpkTigA) | [Gaming_Genius](https://www.playgwent.com/profile/Gaming_Genius) | EN | 265 |
+| [Metallic Danny](https://www.youtube.com/channel/UCSd7Hn8MDbilJqdpfc7UyFg) | [MetallicDanny](https://www.playgwent.com/profile/MetallicDanny) | RU | 211 |
 | [Independent Coalition / EVIL DECKS CLUB](https://www.youtube.com/channel/UCxC5FnHirVaT3grT3JNXrrw) |  | RU | 186 |
-| [Jim_Wolverine](https://www.youtube.com/channel/UCfTtcS6gPVcSeZXvgnFSKsA) | Jim_Wolverine | EN | 184 |
-| [GWENT TWENTY-FOUR-SEVEN](https://www.youtube.com/channel/UCTdhZ9O54w5axDQlKuL3-bA) | stellinka | EN | 174 |
-| [Qcento](https://www.youtube.com/channel/UCDvxjEa8yz5FlQLwH5F05rQ) | Qcento | EN | 158 |
+| [Jim_Wolverine](https://www.youtube.com/channel/UCfTtcS6gPVcSeZXvgnFSKsA) | [Jim_Wolverine](https://www.playgwent.com/profile/Jim_Wolverine) | EN | 184 |
+| [GWENT TWENTY-FOUR-SEVEN](https://www.youtube.com/channel/UCTdhZ9O54w5axDQlKuL3-bA) | [stellinka](https://www.playgwent.com/profile/stellinka) | EN | 174 |
+| [Qcento](https://www.youtube.com/channel/UCDvxjEa8yz5FlQLwH5F05rQ) | [Qcento](https://www.playgwent.com/profile/Qcento) | EN | 158 |
 | [ほぴこの部屋](https://www.youtube.com/channel/UC_WFeh202P_GpCyyINByzSg) |  | JA | 137 |
-| [Lerio Gwent](https://www.youtube.com/channel/UCewUUVi09AEPKhBjZrlX8Gw) | lerio2 | PL | 96 |
-| [Platinum Patrol](https://www.youtube.com/channel/UCyo4_TLaPLFqg0Xup1s3dBA) | IronDestroyer2 | EN | 83 |
-| [AgroeN](https://www.youtube.com/channel/UC9RLe6whI4GRm1n53ue7s_A) | AgroeNYT | PL | 81 |
-| [dauren_1992](https://www.youtube.com/channel/UCzUJq56EobxeCuseP7oCcuw) | Dauren1992 | RU | 79 |
-| [Gwent Gosu](https://www.youtube.com/channel/UCn_dLanqO5ATcGTOwGfd2Pw) | GOSU.. | KO | 68 |
-| [U47](https://www.youtube.com/channel/UC6YizcRYrZMS9-EUTegofJg) | raghav47i | EN | 66 |
+| [Lerio Gwent](https://www.youtube.com/channel/UCewUUVi09AEPKhBjZrlX8Gw) | [lerio2](https://www.playgwent.com/profile/lerio2) | PL | 96 |
+| [Platinum Patrol](https://www.youtube.com/channel/UCyo4_TLaPLFqg0Xup1s3dBA) | [IronDestroyer2](https://www.playgwent.com/profile/IronDestroyer2) | EN | 83 |
+| [AgroeN](https://www.youtube.com/channel/UC9RLe6whI4GRm1n53ue7s_A) | [AgroeNYT](https://www.playgwent.com/profile/AgroeNYT) | PL | 81 |
+| [dauren_1992](https://www.youtube.com/channel/UCzUJq56EobxeCuseP7oCcuw) | [Dauren1992](https://www.playgwent.com/profile/Dauren1992) | RU | 79 |
+| [Gwent Gosu](https://www.youtube.com/channel/UCn_dLanqO5ATcGTOwGfd2Pw) | [GOSU..](https://www.playgwent.com/profile/GOSU..) | KO | 68 |
+| [U47](https://www.youtube.com/channel/UC6YizcRYrZMS9-EUTegofJg) | [raghav47i](https://www.playgwent.com/profile/raghav47i) | EN | 66 |
 | [chinchillas-C](https://www.youtube.com/channel/UCTtSFKzGU6stXDaQF2HxL1Q) |  | EN | 59 |
-| [RYL YZA](https://www.youtube.com/channel/UCKwXH76BXzI0LI516HKXhKw) | LYNNKORA | EN | 57 |
-| [Lemontea4u](https://www.youtube.com/channel/UCzjcmPE9KK-nXH1C1kwqIbg) | Lemontea4u | EN | 54 |
-| [Zim's Strategy Games](https://www.youtube.com/channel/UCif6BPHEO-OgB4ExWIFuy4A) | ZimOfFarSig | EN | 51 |
-| [Kungfoorabbit](https://www.youtube.com/channel/UC15Irsr70j7j_oVsHia_6Zg) | kungfoorabbit | EN | 45 |
-| [Cosmos Zero (Gwent)](https://www.youtube.com/channel/UCivsDAr_4S0oOcY7wZtXnJA) | Cosmos_Zero | FR | 40 |
-| [LucasLegends](https://www.youtube.com/channel/UC4GbguUyAaDADedJ9JkmRHg) | LucasLegends | EN | 37 |
-| [Damidiat](https://www.youtube.com/channel/UCEMZ1hnJ-mM1M0Zt7Id7APQ) | Med_Amine_Okbi | EN | 36 |
-| [GWENT-s2k](https://www.youtube.com/channel/UCRtttPk7StrC3ybgTLLjaRg) | -Mohammed- | EN | 30 |
+| [RYL YZA](https://www.youtube.com/channel/UCKwXH76BXzI0LI516HKXhKw) | [LYNNKORA](https://www.playgwent.com/profile/LYNNKORA) | EN | 57 |
+| [Lemontea4u](https://www.youtube.com/channel/UCzjcmPE9KK-nXH1C1kwqIbg) | [Lemontea4u](https://www.playgwent.com/profile/Lemontea4u) | EN | 54 |
+| [Zim's Strategy Games](https://www.youtube.com/channel/UCif6BPHEO-OgB4ExWIFuy4A) | [Archangel_Zim](https://www.playgwent.com/profile/Archangel_Zim), formerly ZimOfFarSig | EN | 51 |
+| [Kungfoorabbit](https://www.youtube.com/channel/UC15Irsr70j7j_oVsHia_6Zg) | [kungfoorabbit](https://www.playgwent.com/profile/kungfoorabbit) | EN | 45 |
+| [Cosmos Zero (Gwent)](https://www.youtube.com/channel/UCivsDAr_4S0oOcY7wZtXnJA) | [Cosmos_Zero](https://www.playgwent.com/profile/Cosmos_Zero) | FR | 40 |
+| [LucasLegends](https://www.youtube.com/channel/UC4GbguUyAaDADedJ9JkmRHg) | [LucasLegends](https://www.playgwent.com/profile/LucasLegends) | EN | 37 |
+| [Damidiat](https://www.youtube.com/channel/UCEMZ1hnJ-mM1M0Zt7Id7APQ) | [Med_Amine_Okbi](https://www.playgwent.com/profile/Med_Amine_Okbi) | EN | 36 |
+| [GWENT-s2k](https://www.youtube.com/channel/UCRtttPk7StrC3ybgTLLjaRg) | [-Mohammed-](https://www.playgwent.com/profile/-Mohammed-) | EN | 30 |
 | [Morelse](https://www.youtube.com/channel/UCnPJGbgtbe4Tjq9JzWNZEbQ) |  | EN | 23 |
-| [Asensis](https://www.youtube.com/channel/UCg6VQopVhNbzu70tucqGvFA) | A5EN5I5 | PL | 20 |
+| [Asensis](https://www.youtube.com/channel/UCg6VQopVhNbzu70tucqGvFA) | [A5EN5I5](https://www.playgwent.com/profile/A5EN5I5) | PL | 20 |
 | [DeagleLas](https://www.youtube.com/channel/UCwXoOaSpGdNpFxdcGf0cCYg) |  | EN | 17 |
-| [Kerpeten96](https://www.youtube.com/channel/UCWpzUmchsHjHcW5iZzsbiuQ) | Kerpeten96 | EN | 17 |
-| [GAMIXEL](https://www.youtube.com/channel/UC2jolfXQXrZofOZUGlr4oNg) | GAMIXEL | FR | 16 |
+| [Kerpeten96](https://www.youtube.com/channel/UCWpzUmchsHjHcW5iZzsbiuQ) | [Kerpeten96](https://www.playgwent.com/profile/Kerpeten96) | EN | 17 |
+| [GAMIXEL](https://www.youtube.com/channel/UC2jolfXQXrZofOZUGlr4oNg) | [GAMIXEL](https://www.playgwent.com/profile/GAMIXEL) | FR | 16 |
 | [Taverna de Rivia](https://www.youtube.com/channel/UC1LoNd1dp3ifVIb4MKsEt7w) |  | PT-BR | 10 |
-| [JohnDoeDozen Studio](https://www.youtube.com/channel/UCNRqelxZalT3iStBYN85KHg) | MAKRUK | EN | 9 |
-| [A Hearty Hankering for Gwent](https://www.youtube.com/channel/UCnSlVKsaUER_QuozxWHKpjA) | HexafusDemonicus | EN | 8 |
-| [Liar Fire](https://www.youtube.com/channel/UCZbbjiLQ6893dfg5utbBkJg) | LiarFire | EN | 7 |
-| [Babyjosus](https://www.youtube.com/channel/UCVOyP5cP2puzuwGxOckUErw) | Babyjosus | EN | 0 |
-| [Electric 000](https://www.youtube.com/channel/UCOLPgExXbTm3vCphQ27cy_w) | alkso, RGT_Makstron | RU | 0 |
+| [JohnDoeDozen Studio](https://www.youtube.com/channel/UCNRqelxZalT3iStBYN85KHg) | [MAKRUK](https://www.playgwent.com/profile/MAKRUK) | EN | 9 |
+| [A Hearty Hankering for Gwent](https://www.youtube.com/channel/UCnSlVKsaUER_QuozxWHKpjA) | [HexafusDemonicus](https://www.playgwent.com/profile/HexafusDemonicus) | EN | 8 |
+| [Liar Fire](https://www.youtube.com/channel/UCZbbjiLQ6893dfg5utbBkJg) | [LiarFire](https://www.playgwent.com/profile/LiarFire) | EN | 7 |
+| [Babyjosus](https://www.youtube.com/channel/UCVOyP5cP2puzuwGxOckUErw) | [Babyjosus](https://www.playgwent.com/profile/Babyjosus) | EN | 0 |
+| [Electric 000](https://www.youtube.com/channel/UCOLPgExXbTm3vCphQ27cy_w) | [alkso](https://www.playgwent.com/profile/alkso), [RGT_Makstron](https://www.playgwent.com/profile/RGT_Makstron) | RU | 0 |
 | [TaGraJestZbugowana](https://www.youtube.com/channel/UCjJ2-49SvrReBbcf1GwMfYQ) |  | PL | 0 |
-| [АНдрамеД](https://www.youtube.com/channel/UC8TrfttDVHI1FSndZmCXyrg) | 90andramed | RU | 0 |
+| [АНдрамеД](https://www.youtube.com/channel/UC8TrfttDVHI1FSndZmCXyrg) | [90andramed](https://www.playgwent.com/profile/90andramed) | RU | 0 |
 
 Generated by `pnpm build:data` from `data/source/creators.json`: edit that, not this. "Cards in" is the game
 language the videos show; "Decks" counts the decks that credit the channel.

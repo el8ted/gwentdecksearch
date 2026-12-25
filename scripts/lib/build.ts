@@ -318,7 +318,11 @@ function creatorsMarkdown(creators: Creator[], decks: Deck[]): string {
         .map((ch) => `[${cell(ch.title)}](https://www.youtube.com/channel/${ch.id})`)
         .join(', ')
       const langs = [...new Set(c.channels.map((ch) => ch.lang.toUpperCase()))].join(', ')
-      return `| ${channels} | ${cell((c.gwent ?? []).join(', '))} | ${langs} | ${n} |`
+      const ids = (c.gwent ?? [])
+        .map((id) => `[${cell(id)}](https://www.playgwent.com/profile/${encodeURIComponent(id)})`)
+        .concat((c.formerGwent ?? []).map((id) => `formerly ${cell(id)}`))
+        .join(', ')
+      return `| ${channels} | ${ids} | ${langs} | ${n} |`
     })
   return `# Creators
 
@@ -326,6 +330,7 @@ Gwent creators whose YouTube videos link decks on Gwent Deck Search. Each deck f
 (▶ name) and links the video. Please support them: watch, subscribe, drop by a stream.
 
 A Gwent ID is listed only once confirmed, by the creator or from their own videos; search finds the creator by it too.
+It links to their playgwent.com profile, which shows nothing if they keep it private.
 Creators can fix their names or opt out with the
 [I'm a creator](https://github.com/el8ted/gwentdecksearch/issues/new?template=5-creator.yml) form.
 

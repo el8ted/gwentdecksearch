@@ -272,6 +272,7 @@ describe('buildDataset', () => {
     const creators = [
       { channels: [{ id: 'UC2', title: 'Coalition | RU', lang: 'ru' }] },
       ...CREATORS,
+      { formerGwent: ['Old'], channels: [{ id: 'UC3', title: 'Renamed', lang: 'en' }] },
       { gwent: ['Gone'], channels: [{ id: 'UC4', title: 'Gone TV', lang: 'en' }], skip: true },
     ]
     const videos = {
@@ -283,8 +284,9 @@ describe('buildDataset', () => {
 
     // Assert
     expect(page).toContain(
-      '| [shinmiri2](https://www.youtube.com/channel/UCZhWZdKjn0e3ctyVZxsMkKQ) | shinmiri2 | EN | 1 |\n| [Coalition \\| RU](https://www.youtube.com/channel/UC2) |  | RU | 0 |\n',
+      '| [shinmiri2](https://www.youtube.com/channel/UCZhWZdKjn0e3ctyVZxsMkKQ) | [shinmiri2](https://www.playgwent.com/profile/shinmiri2) | EN | 1 |\n| [Coalition \\| RU](https://www.youtube.com/channel/UC2) |  | RU | 0 |\n',
     )
+    expect(page).toContain('| formerly Old |')
     expect(page).not.toContain('Gone')
   })
 

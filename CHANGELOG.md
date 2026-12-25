@@ -8,6 +8,8 @@ the release tag and starts a new Unreleased section. -->
 
 ## Unreleased
 
+- The creators page (linked from Credits) links each Gwent ID to its playgwent.com profile. Private profiles show nothing.
+
 ## 2026-11-07.02
 
 - Clearing the last faction pill no longer drops your chosen leader.

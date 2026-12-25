@@ -165,6 +165,7 @@ An array, one object per creator (a person, or a group channel): their YouTube c
 videos show cards in (the first channel's title is the name decks credit), and `gwent`: Gwent IDs (in-game or
 playgwent names) **confirmed** to be theirs, by the creator or from their videos. Never guessed: a guide author
 embedding a channel's videos doesn't make it theirs. `pnpm creators` adds channels only; IDs go in by hand.
+`formerGwent`: IDs they've renamed from, still searchable.
 `"skip": true` means the channel isn't read: an opt-out, or a channel with nothing recent.
 
 ```json

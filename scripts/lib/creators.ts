@@ -16,6 +16,8 @@ export interface Creator {
    * them. Never guessed: an ID here makes search treat it and the channel as one creator.
    */
   gwent?: string[]
+  /** Confirmed IDs they've since renamed from: still found by them, but with no profile to link. */
+  formerGwent?: string[]
   channels: CreatorChannel[]
   /** Don't read their channels: an opt-out, or a channel that links no decks. Nothing of theirs is credited. */
   skip?: boolean
@@ -38,7 +40,7 @@ export const creatorName = (creator: Creator): string => creator.channels[0]?.ti
 export function creatorAliases(creator: Creator): string[] {
   const shown = creatorName(creator).toLowerCase()
   const seen = new Set([shown])
-  return [...(creator.gwent ?? []), ...creator.channels.map((c) => c.title)].filter((n) => {
+  return [...(creator.gwent ?? []), ...(creator.formerGwent ?? []), ...creator.channels.map((c) => c.title)].filter((n) => {
     const key = n.toLowerCase()
     if (!n || seen.has(key)) return false
     seen.add(key)
@@ -110,7 +112,7 @@ export function creatorEvidence(
   }
   const linked = count([...ids].flatMap((id) => (links[id] ?? []).flatMap((url) => guideAuthor.get(url) ?? [])))
   const embedding = count(embeds.filter((v) => ids.has(v.channel)).map((v) => v.author))
-  const confirmed = new Set((creator.gwent ?? []).map((n) => n.toLowerCase()))
+  const confirmed = new Set([...(creator.gwent ?? []), ...(creator.formerGwent ?? [])].map((n) => n.toLowerCase()))
   const toCheck = [...new Set([...linked, ...embedding].filter(([, n]) => n >= 2).map(([a]) => a))].filter(
     (a) => !confirmed.has(a.toLowerCase()),
   )
