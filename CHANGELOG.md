@@ -8,6 +8,8 @@ the release tag and starts a new Unreleased section. -->
 
 ## Unreleased
 
+## 2026-12-25
+
 - Seven more creators are credited: KaFu, Artem Ostrovlyanchik, Chicmen, Balderos, Morph_2003, Maciej Gwintownik and The_Milanista. Their decks arrive with the next deck update.
 - The creators page (linked from Credits) links each Gwent ID to its playgwent.com profile. Private profiles show nothing.
 
