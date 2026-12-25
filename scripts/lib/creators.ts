@@ -40,12 +40,14 @@ export const creatorName = (creator: Creator): string => creator.channels[0]?.ti
 export function creatorAliases(creator: Creator): string[] {
   const shown = creatorName(creator).toLowerCase()
   const seen = new Set([shown])
-  return [...(creator.gwent ?? []), ...(creator.formerGwent ?? []), ...creator.channels.map((c) => c.title)].filter((n) => {
-    const key = n.toLowerCase()
-    if (!n || seen.has(key)) return false
-    seen.add(key)
-    return true
-  })
+  return [...(creator.gwent ?? []), ...(creator.formerGwent ?? []), ...creator.channels.map((c) => c.title)].filter(
+    (n) => {
+      const key = n.toLowerCase()
+      if (!n || seen.has(key)) return false
+      seen.add(key)
+      return true
+    },
+  )
 }
 
 /** A community guide's video, with the channel it's on. */
