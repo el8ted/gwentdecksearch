@@ -10,11 +10,11 @@ Creators can fix their names or opt out with the
 
 | Channel | Gwent ID | Cards in | Decks |
 |---|---|---|---:|
-| [Dosen Casual Gamer](https://www.youtube.com/channel/UCKKHVP4M8kpfQez1HUPO5bQ) | [DosenCasualGamer](https://www.playgwent.com/profile/DosenCasualGamer) | EN | 329 |
+| [Dosen Casual Gamer](https://www.youtube.com/channel/UCKKHVP4M8kpfQez1HUPO5bQ) | [DosenCasualGamer](https://www.playgwent.com/profile/DosenCasualGamer) | EN | 327 |
 | [shinmiri2](https://www.youtube.com/channel/UCZhWZdKjn0e3ctyVZxsMkKQ) | [shinmiri2](https://www.playgwent.com/profile/shinmiri2) | EN | 276 |
-| [Gaming Genius](https://www.youtube.com/channel/UCtiGK48LB7tHIesiUpkTigA) | [Gaming_Genius](https://www.playgwent.com/profile/Gaming_Genius) | EN | 263 |
+| [Gaming Genius](https://www.youtube.com/channel/UCtiGK48LB7tHIesiUpkTigA) | [Gaming_Genius](https://www.playgwent.com/profile/Gaming_Genius) | EN | 262 |
 | [Metallic Danny](https://www.youtube.com/channel/UCSd7Hn8MDbilJqdpfc7UyFg) | [MetallicDanny](https://www.playgwent.com/profile/MetallicDanny) | RU | 210 |
-| [Jim_Wolverine](https://www.youtube.com/channel/UCfTtcS6gPVcSeZXvgnFSKsA) | [Jim_Wolverine](https://www.playgwent.com/profile/Jim_Wolverine) | EN | 189 |
+| [Jim_Wolverine](https://www.youtube.com/channel/UCfTtcS6gPVcSeZXvgnFSKsA) | [Jim_Wolverine](https://www.playgwent.com/profile/Jim_Wolverine) | EN | 190 |
 | [Independent Coalition / EVIL DECKS CLUB](https://www.youtube.com/channel/UCxC5FnHirVaT3grT3JNXrrw) |  | RU | 188 |
 | [GWENT TWENTY-FOUR-SEVEN](https://www.youtube.com/channel/UCTdhZ9O54w5axDQlKuL3-bA) | [stellinka](https://www.playgwent.com/profile/stellinka) | EN | 173 |
 | [Qcento](https://www.youtube.com/channel/UCDvxjEa8yz5FlQLwH5F05rQ) | [Qcento](https://www.playgwent.com/profile/Qcento) | EN | 158 |
@@ -23,7 +23,7 @@ Creators can fix their names or opt out with the
 | [AgroeN](https://www.youtube.com/channel/UC9RLe6whI4GRm1n53ue7s_A) | [AgroeNYT](https://www.playgwent.com/profile/AgroeNYT) | PL | 81 |
 | [Platinum Patrol](https://www.youtube.com/channel/UCyo4_TLaPLFqg0Xup1s3dBA) | [IronDestroyer2](https://www.playgwent.com/profile/IronDestroyer2) | EN | 81 |
 | [dauren_1992](https://www.youtube.com/channel/UCzUJq56EobxeCuseP7oCcuw) | [Dauren1992](https://www.playgwent.com/profile/Dauren1992) | RU | 77 |
-| [KaFu](https://www.youtube.com/channel/UCZdcIa6UWKgo-nPXamxX6Ig) | [Kafucc](https://www.playgwent.com/profile/Kafucc) | DE | 71 |
+| [KaFu](https://www.youtube.com/channel/UCZdcIa6UWKgo-nPXamxX6Ig) | [Kafucc](https://www.playgwent.com/profile/Kafucc) | DE | 72 |
 | [Gwent Gosu](https://www.youtube.com/channel/UCn_dLanqO5ATcGTOwGfd2Pw) | [GOSU..](https://www.playgwent.com/profile/GOSU..) | KO | 68 |
 | [U47](https://www.youtube.com/channel/UC6YizcRYrZMS9-EUTegofJg) | [raghav47i](https://www.playgwent.com/profile/raghav47i) | EN | 68 |
 | [chinchillas-C](https://www.youtube.com/channel/UCTtSFKzGU6stXDaQF2HxL1Q) |  | EN | 57 |
